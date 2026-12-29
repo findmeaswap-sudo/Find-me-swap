@@ -1,1 +1,1462 @@
-
+Lahore University of Management Sciences
+Class Schedule
+Semester: Spring 2027 (LUMS) Session Dates: 11-Jan-2027 to 30-Apr-2027
+Prepared on: 29-Dec-2026 11:54 AM Printed on: 29-Dec-2026 12:02 PM
+Note: Class venue will be announced before add/drop period
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+ACCT 100 Principles of Financial Accounting 3 LEC 1 16W TR 5:00PM 6:15PM Zainab Mehmood
+LEC 2 16W MW 12:30PM 1:45PM Mahin Moazzam
+ACCT 130 Principles of Management Accounting 3 LEC 1 16W MW 3:30PM 4:45PM Mahin Moazzam
+ACCT 220 Corporate Financial Reporting I 3 LEC 1 16W MW 8:00AM 9:15AM Muhammad Imran
+ACCT 250 Auditing 3 LEC 1 16W TR 12:30PM 1:45PM Syed Zain ul Abidin
+LEC 2 16W TR 2:00PM 3:15PM Syed Zain ul Abidin
+LEC 3 16W TR 3:30PM 4:45PM Syed Zain ul Abidin
+LEC 4 16W TR 8:00AM 9:15AM Muhammad Aleem
+Zubair
+LEC 5 16W TR 5:00PM 6:15PM Omair Haroon
+ACCT 320 Corporate Financial Reporting II 3 LEC 1 16W TR 3:30PM 4:45PM Samia Ahmed Ali
+LEC 2 16W MW 2:00PM 3:15PM Samia Ahmed Ali
+LEC 3 16W TR 12:30PM 1:45PM Samia Ahmed Ali
+LEC 4 16W TR 2:00PM 3:15PM Samia Ahmed Ali
+LEC 5 16W TR 5:00PM 6:15PM Mohib Abbas Ali
+ACCT 331 Strategic Management Accounting and
+Control Systems 3 LEC 1 16W MW 3:30PM 4:45PM Saira Rizwan
+ACCT 362 Fraud Examination and Forensic
+Accounting 3 LEC 1 16W MW 12:30PM 1:45PM Abdul Rauf
+ACCT 370 Applied Taxation 3 LEC 1 16W TR 8:00AM 9:15AM Nafeh Akbar
+ACCT 411 Applied Financial Analysis 3 LEC 1 16W MW 5:00PM 6:15PM Saira Rizwan
+ACCT 482 Governance, Risk and Compliance 3 LEC 1 16W MW 8:00AM 9:15AM Ali Qamar
+ACCT D110 Accounting - I 1 LEC 1 12W - FBR MW 8:30AM 10:30AM Ayesha Bhatti
+Samia Ahmed Ali
+LEC 2 12W - FBR MW 2:00PM 4:00PM Asad Alam
+Ayesha Bhatti
+ACCT D120 Income Tax 1 LEC 1 12W - FBR F 9:00AM 1:00PM Nafeh Akbar
+ACCT D130 Sales Tax and FED 1 LEC 1 12W - FBR R 9:30AM 1:30PM Nafeh Akbar
+ACF 5101 Financial Management and Accounting 3 LEC 1 MS2 FSU 11:00AM 1:00PM Syed Mubashir Ali
+Omair Haroon
+LEC 2 MS2 FSU 2:00PM 4:00PM Syed Mubashir Ali
+Omair Haroon
+AI 600 Deep Learning 3 LEC 1 16W U 9:00AM 12:00PM Momin Ayub Uppal
+AI 605 AI, Ethics, and Human Agency 3 LEC 1 16W S 2:00PM 5:00PM Mian Muhammad
+Nauman Faizi
+AI 620 Fundamentals of Data Engineering 3 LEC 1 16W S 9:00AM 12:00PM Hassan Mohy-ud-Din
+CS 4306 Fundamentals of Data Engineering 3 w/ AI 620
+CS 5319 Fundamentals of Data Engineering 3 w/ AI 620
+EE 5106 Fundamentals of Data Engineering 3 w/ AI 620
+AI 621 Agentic AI and LLMOps 3 LEC 1 16W S 9:00AM 12:00PM Ali Khawaja
+CS 5305 Agentic AI and LLMOps 3 w/ AI 621
+AI 623 Deep Vision Language Action Models 3 LEC 1 16W U 2:00PM 5:00PM Muhammad Tahir
+CS 4304 Deep Vision Language Action Models 3 w/ AI 623
+CS 5308 Deep Vision Language Action Models 3 w/ AI 623
+EE 5104 Deep Vision Language Action Models 3 w/ AI 623
+AI 641 AI for Robotics 3 LEC 1 16W S 2:00PM 5:00PM Hassan Jaleel
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 1 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+CS 4307 AI for Robotics 3 w/ AI 641
+CS 5322 AI for Robotics 3 w/ AI 641
+EE 5107 AI for Robotics 3 w/ AI 641
+AI 642 Vision and Perception for Embodied
+Robotics 3 LEC 1 16W S 2:00PM 5:00PM Murtaza Taj
+CS 4312 Vision and Perception for Embodied
+Robotics 3 w/ AI 642
+CS 5324 Vision and Perception for Embodied
+Robotics 3 w/ AI 642
+ANTH 100 Introduction to Cultural Anthropology 4 LEC 1 16W MW 2:00PM 3:50PM Ghazal Asif
+ANTH 244 Political Anthropology 4 LEC 1 16W TR 12:00PM 1:50PM Ghazal Asif
+POL 265 Political Anthropology 4 w/ ANTH 244
+ANTH 250 Gender and Power 4 LEC 1 16W TR 10:00AM 11:50AM Sadaf Ahmad
+GSS 242 Gender and Power 4 w/ ANTH 250
+ANTH 276 Anthropology of Social Media 4 LEC 1 16W MW 12:00PM 1:50PM Rabia Kamal
+ANTH 310 Classical Anthropological Theory 4 LEC 1 16W MW 2:00PM 3:50PM Dominic William Esler
+ANTH 320 Qualitative Research Methods 4 LEC 1 16W TR 12:00PM 1:50PM Tania Saeed
+ANTH 445 Anthropology of the Police and
+Policing 4 LEC 1 16W MW 2:00PM 3:50PM Sadaf Ahmad
+POL 466 Anthropology of the Police and
+Policing 4 w/ ANTH 445
+ANTH 484 The Anthropology of the Rural 4 LEC 1 16W TR 2:00PM 3:50PM Dominic William Esler
+ENV 444 The Anthropology of the Rural 4 w/ ANTH 484
+AST 104 The Universe Around Us 3 LEC 1 16W TR 12:30PM 1:45PM Adil Umar Khawaja
+BIO 100 Biology Laboratory 1 LAB 1 8Wk2 M 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 1 8Wk2 M 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 2 8Wk2 T 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 2 8Wk2 T 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 3 8Wk2 W 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 3 8Wk2 W 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 4 8Wk2 R 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 4 8Wk2 R 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 5 8Wk1 M 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 5 8Wk1 M 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 2 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+Muhammad Tariq
+LAB 6 8Wk1 T 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 6 8Wk1 T 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 7 8Wk1 W 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 7 8Wk1 W 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+LAB 8 8Wk1 R 10:00AM 12:50PM Aishah Bilal
+Khalida Mazhar
+LEC 8 8Wk1 R 9:00AM 9:50AM Zaigham Shahzad
+Khalida Mazhar
+Khurram Bashir
+Muhammad Tariq
+BIO 101 Introductory Biology 3 LEC 1 16W MW 5:00PM 6:15PM Amir Faisal
+Laraib Iqbal Malik
+Muhammad Tariq
+BIO 212 Biochemistry 3 LEC 1 16W TR 5:00PM 6:15PM Eraj Shafiq Khokhar
+CHEM 251 Biochemistry 3 w/ BIO 212
+BIO 231 Computational Biology I 3 LEC 1 16W TR 9:30AM 10:45AM Laraib Iqbal Malik
+CS 232 Computational Biology I 3 w/ BIO 231
+BIO 314 Virology and Microbiology 3 LEC 1 16W TR 1:00PM 2:15PM Shaper Mirza
+BIO 402 Seminar in Biology II 1 SEM 1 16W R 10:30AM 11:20AM Khurram Bashir
+BIO 415 Developmental Biology I 3 LEC 1 16W MW 2:00PM 3:15PM Muhammad Tariq
+Muhammad Shoaib
+BIO 515 Eukaryotic Development 3 w/ BIO 415
+BIO 512 Advance Biochemistry 3 LEC 1 16W MW 10:00AM 11:15AM Amir Faisal
+Muhammad Shoaib
+BIO 519 Immunology 3 LEC 1 16W MW 12:30PM 1:45PM Shaper Mirza
+BIO 611 Cell Signaling 3 LEC 1 16W TR 10:30AM 11:45AM Amir Faisal
+Muhammad Shoaib
+BIO 621 Genetics and Genomics 3 LEC 1 16W TR 4:30PM 5:45PM Muhammad Tariq
+Khurram Bashir
+Zaigham Shahzad
+CHE 230 Chemical Engineering
+Thermodynamics 3 LEC 1 16W MW 10:30AM 11:45AM Faheem Hassan Akhtar
+CHE 273 Fluid Mechanics 3 LEC 1 16W MWF 2:00PM 2:50PM Qasim Imtiaz
+PHY 362 Fluid Mechanics 3 w/ CHE 273
+CHE 300B Chemical Engineering Lab III 1 LAB 1 16W T 2:00PM 4:50PM Syed Qamber Ali Zaidi
+CHE 300C Chemical Engineering Lab IV 1 LAB 1 16W F 9:00AM 11:50AM Hafiz Muhammad Afzal
+CHE 312 Fundamentals of Environmental
+Engineering 3 LEC 1 16W TR 5:00PM 6:15PM Tauqeer Abbas
+CHE 315 Chemical Process Simulation 3 LEC 1 16W MW 5:00PM 6:15PM Asif Nadeem Tabish
+CHE 330 Math Methods in Chemical
+Engineering II 3 LEC 1 16W MW 8:00AM 9:15AM Usman Bin Shahid
+CHE 360 Chemical Kinetics and Reaction
+Engineering 3 LEC 1 16W MW 9:30AM 10:45AM Ali Rauf
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 3 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+CHE 390 Transport Phenomena 3 LEC 1 16W MW 3:30PM 4:45PM Qasim Imtiaz
+CHE 412 Membrane Science and Engineering 3 LEC 1 16W TR 9:00AM 10:15AM Faheem Hassan Akhtar
+CHE 413 Process Optimization 3 LEC 1 16W TR 8:00AM 9:15AM Usman Bin Shahid
+CHE 430 Chemical Process Control 3 LEC 1 16W TR 9:00AM 10:15AM Qandeel Almas
+CHE 480 Chemical Process Design II 3 LEC 1 16W M 8:00AM 8:50AM Qandeel Almas
+LAB 1 16W TR 12:30PM 3:20PM Qandeel Almas
+CHE 512 Biochemical Engineering 3 LEC 1 16W TR 11:00AM 12:15PM Shahana Khurshid
+CHEM 100 Experimental Chemistry 1 LAB 1 8Wk1 M 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 1 8Wk1 M 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 2 8Wk1 T 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 2 8Wk1 T 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 3 8Wk1 W 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 3 8Wk1 W 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 4 8Wk1 R 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 4 8Wk1 R 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 5 8Wk2 M 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 5 8Wk2 M 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 6 8Wk2 T 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 6 8Wk2 T 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 7 8Wk2 W 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 7 8Wk2 W 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+LAB 8 8Wk2 R 10:00AM 12:50PM Basit Yameen
+Habib-ur- Rehman
+LEC 8 8Wk2 R 9:00AM 9:50AM Basit Yameen
+Habib-ur- Rehman
+CHEM 230 Organic Chemistry Lab I 2 LAB 1 16W F 8:00AM 1:50PM Irshad Hussain
+Muhammad Saeed
+CHE 200A Chemical Engineering Lab I 2 w/ CHEM 230
+CHEM 233 Molecular Spectroscopy 3 LEC 1 16W TR 9:30AM 10:45AM Muhammad Saeed
+PHY 337 Molecular Spectroscopy 3 w/ CHEM 233
+CHEM 311 Chemical Thermodynamics 3 LEC 1 16W MW 9:30AM 10:45AM Falak Sher
+CHEM 313 Special Topics in Physical Chemistry 3 LEC 1 16W MW 5:00PM 6:15PM TBA
+CHEM 320 Inorganic Chemistry Lab 2 LAB 1 16W F 9:00AM 11:50AM Ghayoor Abbas Chotana
+LEC 1 16W F 8:00AM 8:50AM Ghayoor Abbas Chotana
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 4 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+CHEM 334 Advanced Organic Chemistry 3 LEC 1 16W MW 11:00AM 12:15PM Rahman Shah Zaib
+Saleem
+CHEM 503 Experimental Methods in Chemical
+Research 3 LAB 1 16W R 8:00AM 1:50PM TBA
+LEC 1 16W R 3:30PM 4:20PM TBA
+CHEM 513 Electrochemical Energy Storage and
+Conversion 3 LEC 1 16W TR 2:00PM 3:15PM Ali Rauf
+CHEM 515 Polymer Science and Technology 3 LEC 1 16W MW 2:00PM 3:15PM Basit Yameen
+CHE 319 Polymer Science and Technology 3 w/ CHEM 515
+CHEM 522 Inorganic Materials Chemistry 3 LEC 1 16W TR 5:00PM 6:15PM TBA
+CHEM 533 Organic Spectroscopy 3 LEC 1 16W MW 5:00PM 6:15PM Rahman Shah Zaib
+Saleem
+CHEM 712 Quantum Chemistry and Spectroscopy 3 LEC 1 16W MW 3:30PM 4:45PM Habib-ur- Rehman
+CLCA 1213 Introduction to Global Cinemas 4 LEC 1 16W MW 2:00PM 3:50PM Zebunnisa Hamid
+CLCA 2122 Urdu Afsana 4 LEC 1 16W MW 4:00PM 5:50PM Ahtisham Ali
+CLCA 2136 A Survey of Persian Classics 4 LEC 1 16W MW 12:00PM 1:50PM Fatima Fayyaz
+REL 237 A Survey of Persian Classics 4 w/ CLCA 2136
+CLCA 2223 The Art of Television and Web Series 4 LEC 1 16W MW 12:00PM 1:50PM Raja Mohammad Tabish
+Habib
+CLCA 2402 Book Illustration 4 LEC 1 16W MW 4:00PM 5:50PM Mahnoor Azeem
+CLCA 3126 Faiz Ahmad Faiz: Resistance and
+Aesthetics 4 LEC 1 16W MW 2:00PM 3:50PM Nasir Abbas
+CLCA 3223 Screenwriting Workshop 4 LEC 1 16W TR 2:00PM 3:50PM Raja Mohammad Tabish
+Habib
+CLCA 3310 Fiction Writing Workshop 4 LEC 1 16W MW 2:00PM 3:50PM Bilal Tanweer
+CLCA 3523 Advanced Motion Media Techniques
+(Animation II) 4 LEC 1 16W TR 10:00AM 11:50AM Muhammad Tayyab
+Younas
+CS 100 Computational Problem Solving 3 LEC 1 16W MW 1:00PM 1:50PM Malik Jahan Khan
+Muhammad. Tahir
+LAB 1 16W F 2:00PM 4:50PM Malik Jahan Khan
+Muhammad. Tahir
+CS 200 Introduction to Programming 4 LEC 1 16W MW 3:30PM 4:45PM Naveed Arshad
+Muhammad Saqib Ilyas
+Abdullah Azhar
+Haleema Jamil
+LAB 1 16W F 8:00AM 10:50AM Naveed Arshad
+Muhammad Saqib Ilyas
+Abdullah Azhar
+Haleema Jamil
+LEC 2 16W MW 5:00PM 6:15PM Naveed Arshad
+Muhammad Saqib Ilyas
+Abdullah Azhar
+Haleema Jamil
+LAB 2 16W M 8:00AM 10:50AM Naveed Arshad
+Muhammad Saqib Ilyas
+Abdullah Azhar
+Haleema Jamil
+EE 201 Introduction to Programming 4 w/ CS 200
+CS 202 Data Structures 3 LEC 1 16W MW 2:00PM 3:15PM Maryam Abdul Ghafoor
+EE 202 Data Structures 3 w/ CS 202
+CS 2021 Data Structures with Python 3 LEC 1 16W TR 12:30PM 1:45PM Mian Muhammad Awais
+Shafay Shamail
+Aroofa Nasir
+CS 300 Advanced Programming 3 LEC 1 16W TR 10:00AM 11:15AM Waqar Ahmad
+Abdul Rafay
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 5 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 2 16W TR 11:30AM 12:45PM Waqar Ahmad
+Abdul Rafay
+CS 310 Algorithms 3 LEC 1 16W TR 9:30AM 10:45AM Maryam Abdul Ghafoor
+Malik Jahan Khan
+LEC 2 16W MW 9:30AM 10:45AM Maryam Abdul Ghafoor
+Malik Jahan Khan
+CS 5102 Algorithms 3 w/ CS 310
+CS 315 Theory of Automata 3 LEC 1 16W MW 12:30PM 1:45PM Laraib Iqbal Malik
+MATH 356 Theory of Automata 3 w/ CS 315
+CS 331 Foundations of AI and Machine
+Learning 3 LEC 1 16W MW 3:30PM 4:45PM Malik Jahan Khan
+CHE 3102 Foundations of AI and Machine
+Learning 3 w/ CS 331
+CS 5306 Foundations of AI and Machine
+Learning 3 w/ CS 331
+EE 315 Foundations of AI and Machine
+Learning 3 w/ CS 331
+EE 514 Foundations of AI and Machine
+Learning 3 w/ CS 331
+CS 334 Principles and Techniques of Data
+Science 3 LEC 1 16W TR 9:30AM 10:45AM Muhammad Saqib Ilyas
+Aroofa Nasir
+EE 402 Principles and Techniques of Data
+Science 3 w/ CS 334
+CS 340 Databases 3 LEC 1 16W TR 3:30PM 4:45PM Ali Khawaja
+CS 360 Software Engineering 3 LEC 1 16W MW 8:00AM 9:15AM Suleman Shahid
+Muhammad Wahid
+LEC 2 16W MW 11:00AM 12:15PM Suleman Shahid
+Muhammad Wahid
+CS 382 Network-Centric Computing 3 LEC 1 16W TR 2:00PM 3:15PM Zartash Afzal Uzmi
+Basit Shafiq
+Haseeb Ashfaq Janjua
+EE 475 Network-Centric Computing 3 w/ CS 382
+CS 413 Teaching CS Beyond Campus:
+Shaping Tech Literacy for Tomorrow 3 LEC 1 16W MW 2:00PM 3:15PM Danyal Haroon
+CS 4308 Graph Machine Learning 3 LEC 1 16W MW 2:00PM 3:15PM Mudassir Shabbir
+CS 5327 Graph Machine Learning 3 w/ CS 4308
+MATH 457 Graph Machine Learning 3 w/ CS 4308
+CS 432 Data Mining Tasks and Techniques 3 LEC 1 16W MW 2:00PM 3:15PM Asim Karim
+CS 536 Data Mining Tasks and Techniques 3 w/ CS 432
+CS 433 Speech Processing 3 LEC 1 16W MW 5:00PM 6:15PM Agha Ali Raza
+Sheikh Muhammad Bilal
+CS 5318 Speech Processing 3 w/ CS 433
+EE 415 Speech Processing 3 w/ CS 433
+CS 437 Deep Learning 3 SEM 1 16W F 9:00AM 11:50AM Murtaza Taj
+CS 5317 Deep Learning 3 w/ CS 437
+EE 414 Deep Learning 3 w/ CS 437
+EE 517 Deep Learning 3 w/ CS 437
+CS 466 Human-Computer Interaction and
+Design 3 LEC 1 16W MW 3:30PM 4:45PM Suleman Shahid
+Danyal Haroon
+CS 5613 Human-Computer Interaction and
+Design 3 w/ CS 466
+CS 473 Network Security 3 SEM 1 16W F 2:00PM 4:50PM Muhammad Fareed
+Zaffar
+CS 5714 Network Security 3 w/ CS 473
+EE 483 Network Security 3 w/ CS 473
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 6 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+CS 485 Hardware Acceleration Using CUDA 3 LEC 1 16W MW 5:00PM 6:15PM Muhammad Jahangir
+Ikram
+CS 5606 Designing Human-Centered AI 3 LEC 1 16W MW 11:30AM 12:45PM Maryam Mustafa
+CS 6303 Topics in Large Language Models:
+Systems, Applications and Impacts 3 LEC 1 16W MW 9:00AM 10:15AM Zafar Ayyub Qazi
+CS 677 Internet of Things 3 LEC 1 16W MW 5:00PM 6:15PM Muhammad Hammad
+Alizai
+Muhammad Ali Siddiqi
+Naveed Anwar Bhatti
+DISC 112 Computer and Problem Solving 4 LEC 1 16W MW 9:30AM 10:45AM TBA
+LAB 1 16W M 2:00PM 4:50PM TBA
+LEC 2 16W MW 11:00AM 12:15PM Mahira Ilyas
+LAB 2 16W W 2:30PM 5:20PM Mahira Ilyas
+LEC 3 16W MW 8:00AM 9:15AM TBA
+LAB 3 16W M 2:00PM 4:50PM TBA
+LEC 4 16W MW 12:30PM 1:45PM TBA
+LAB 4 16W W 2:30PM 5:20PM TBA
+LEC 5 16W MW 8:00AM 9:15AM Humbal Tariq
+LAB 5 16W R 3:30PM 6:20PM Humbal Tariq
+LEC 6 16W MW 9:30AM 10:45AM Humbal Tariq
+LAB 6 16W R 3:30PM 6:20PM TBA
+LEC 7 16W MW 11:00AM 12:15PM Humbal Tariq
+LAB 7 16W F 9:30AM 12:20PM Humbal Tariq
+LEC 8 16W MW 2:00PM 3:15PM Humbal Tariq
+LAB 8 16W F 2:30PM 5:20PM Humbal Tariq
+DISC 203 Probability and Statistics 3 LEC 1 16W TR 11:00AM 12:15PM Maheen Aamir Syed
+LEC 2 16W TR 2:00PM 3:15PM TBA
+DISC 212 Introduction to Management Science 3 LEC 1 16W TR 2:00PM 3:15PM Zaid Saeed Khan
+LEC 2 16W TR 3:30PM 4:45PM Zaid Saeed Khan
+LEC 3 16W MW 2:00PM 3:15PM Kamran Rashid
+LEC 4 16W MW 12:30PM 1:45PM Kamran Rashid
+DISC 231 Operations Management 3 LEC 1 16W TR 11:00AM 12:15PM Samnan Ali
+LEC 2 16W TR 12:30PM 1:45PM Samnan Ali
+LEC 3 16W MW 11:00AM 12:15PM Raja Usman Khalid
+DISC 320 Management Inquiry: Research Skills
+for Business Problems 3 LEC 1 16W TR 11:00AM 12:15PM Zehra Waheed
+DISC 321 Decision Analysis 4 LEC 1 16W MW 9:00AM 10:50AM Sheikh Attique Ur
+Rehman
+LEC 2 16W TR 9:00AM 10:50AM Sheikh Attique Ur
+Rehman
+DISC 322 Optimization Methods in Management
+Science 3 LEC 1 16W MW 9:30AM 10:45AM Kamran Rashid
+LEC 2 16W MW 11:00AM 12:15PM Kamran Rashid
+DISC 323 Decision Behaviour 3 LEC 1 16W MW 5:00PM 6:15PM Sheikh Attique Ur
+Rehman
+LEC 2 16W TR 5:00PM 6:15PM Sheikh Attique Ur
+Rehman
+DISC 8201 Decision Behaviour 3 w/ DISC 323
+DISC 325 Business Data Management 3 LEC 1 16W TR 5:00PM 6:15PM Eesha Tariq
+DISC 326 Data Science for Decision Making 3 LEC 1 16W MW 9:30AM 10:45AM Muhammad Asad
+Shoaib
+DISC 327 Risk Management Process 3 LEC 1 16W MW 5:00PM 6:15PM Muhammad Nisar ur
+Rehman
+DISC 333 Supply Chain and Logistics
+Management 3 LEC 1 16W TR 9:30AM 10:45AM Muhammad Saad Amjad
+DISC 335 Transportation and Logistics
+Management 3 LEC 1 16W MW 5:00PM 6:15PM Muhammad Saad Amjad
+DISC 420 Business Analytics 3 LEC 1 16W MW 12:30PM 1:45PM Maheen Aamir Syed
+LEC 2 16W MW 2:00PM 3:15PM Maheen Aamir Syed
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 7 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+DISC 472 Generative AI for Business and
+Automation 4 LEC 1 16W TR 3:00PM 4:50PM Adnan Zahid
+DISC 8603 Causal Models 1.5 LEC 1 8W1-PhD M 10:00AM 1:00PM Muhammad Ghufran
+Ahmad
+DISC 8604 Machine Learning Models 1.5 LEC 1 8W2-PhD M 10:00AM 1:00PM Muhammad Ghufran
+Ahmad
+DISC 8607 Qualitative Research Methods 3 LEC 1 16W F 10:00AM 1:00PM Ayesha Masood
+DISC D130 Data Analytics and Visualization 1 LEC 1 12W - FBR MW 10:30AM 12:30PM Zaid Saeed Khan
+Maheen Aamir Syed
+ECON 100 Principles of Economics 4 LEC 1 16W MW 2:00PM 3:50PM Nadia Mukhtar Sayed
+ECON 111 Principles of Microeconomics 4 LEC 1 16W MW 10:00AM 11:15AM Lyyla Khalid
+RAC 1 16W R 9:00AM 9:50AM Noor Adnan Qureshi
+RAC 2 16W R 10:00AM 10:50AM Noor Adnan Qureshi
+RAC 3 16W R 11:00AM 11:50AM Noor Adnan Qureshi
+LEC 2 16W TR 12:00PM 1:15PM Lyyla Khalid
+RAC 4 16W F 8:00AM 8:50AM Noor Adnan Qureshi
+RAC 5 16W F 9:00AM 9:50AM Noor Adnan Qureshi
+RAC 6 16W F 2:00PM 2:50PM Noor Adnan Qureshi
+LEC 3 16W TR 4:30PM 5:45PM Hana Zahir
+RAC 7 16W F 3:00PM 3:50PM Ayesha Karim Malik
+RAC 8 16W F 4:00PM 4:50PM Ayesha Karim Malik
+RAC 9 16W F 2:00PM 2:50PM Ayesha Karim Malik
+LEC 4 16W TR 2:00PM 3:15PM Hana Zahir
+RAC 10 16W F 9:00AM 9:50AM Ayesha Karim Malik
+RAC 11 16W F 12:00PM 12:50PM Ayesha Karim Malik
+RAC 12 16W F 8:00AM 8:50AM Ayesha Karim Malik
+ECON 121 Principles of Macroeconomics 4 LEC 1 16W MW 10:00AM 11:15AM Xiaolong Hou
+RAC 1 16W F 10:00AM 10:50AM Khadija Aftab
+RAC 2 16W F 11:00AM 11:50AM Khadija Aftab
+RAC 3 16W F 12:00PM 12:50PM Khadija Aftab
+LEC 2 16W MW 5:00PM 6:15PM Xiaolong Hou
+RAC 4 16W F 2:00PM 2:50PM Khadija Aftab
+RAC 5 16W F 3:00PM 3:50PM Khadija Aftab
+RAC 6 16W F 5:00PM 5:50PM Khadija Aftab
+LEC 3 16W TR 10:00AM 11:15AM Antonio Marasco
+RAC 7 16W W 9:00AM 9:50AM Anum Fatima
+RAC 8 16W W 10:00AM 10:50AM Anum Fatima
+RAC 9 16W W 11:00AM 11:50AM Anum Fatima
+LEC 4 16W TR 4:00PM 5:15PM Fahd Ali
+RAC 11 16W F 10:00AM 10:50AM Anum Fatima
+RAC 12 16W F 11:00AM 11:50AM Anum Fatima
+RAC 10 16W F 9:00AM 9:50AM Anum Fatima
+ECON 202 Readings in Economics 4 LEC 1 16W TR 10:00AM 11:50AM Khalid Mir
+ECON 211 Intermediate Microeconomics 4 LEC 1 16W TR 12:00PM 1:50PM Sher Afghan Asad
+LEC 2 16W TR 4:30PM 6:20PM Sher Afghan Asad
+LEC 3 16W MW 12:00PM 1:50PM Malik Fakhar Ahmed
+ECON 213 Behavioral Economics 4 LEC 1 16W MW 12:00PM 1:50PM Farah Said
+ECON 221 Intermediate Macroeconomics 4 LEC 1 16W MW 8:00AM 9:50AM Syed Zahid Ali
+LEC 2 16W MW 4:00PM 5:50PM Antonio Marasco
+LEC 3 16W MW 10:00AM 11:50AM Usman Elahi
+ECON 230 Statistics and Data Analysis 4 LEC 1 16W MW 8:00AM 9:50AM Sumaya Falak Memon
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 8 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 2 16W MW 2:00PM 3:50PM Sumaya Falak Memon
+LEC 3 16W TR 8:00AM 9:50AM Osama Khan
+LEC 4 16W TR 2:00PM 3:50PM Osama Khan
+ECON 2301 Data Analytics Lab I 2 LAB 1 16W F 10:00AM 12:50PM Rabia Saeed
+LEC 1 16W F 9:00AM 9:50AM TBA
+LAB 2 16W R 10:00AM 12:50PM Rabia Saeed
+LEC 2 16W R 9:00AM 9:50AM Rabia Saeed
+LAB 3 16W F 3:00PM 5:50PM Hamza Sohail
+LEC 3 16W F 2:00PM 2:50PM Hamza Sohail
+LAB 4 16W T 3:00PM 5:50PM Hamza Sohail
+LEC 4 16W T 2:00PM 2:50PM Hamza Sohail
+ECON 233 Introduction to Game Theory 4 LEC 1 16W MW 12:00PM 1:50PM Faisal Bari
+LEC 2 16W MW 10:00AM 11:50AM Faisal Bari
+MATH 232 Introduction to Game Theory 4 w/ ECON 233
+ECON 261 Principles of Finance 4 LEC 1 16W TR 10:00AM 11:50AM Sheraz Latif Malik
+ECON 262 Mathematical Applications in
+Economics 4 LEC 1 16W TR 12:00PM 1:50PM Amin Hussain
+ECON 330 Econometrics 4 LEC 1 16W TR 10:00AM 11:50AM Adeel Tariq
+LEC 2 16W TR 1:00PM 2:50PM Adeel Tariq
+LEC 3 16W MW 10:00AM 11:50AM Muhammad Farooq
+Naseer
+ECON 3301 Data Analytics Lab II 2 LAB 1 16W F 10:00AM 12:50PM Rabia Khan
+LEC 1 16W F 9:00AM 9:50AM Rabia Khan
+LAB 2 16W F 3:00PM 5:50PM Rabia Khan
+LEC 2 16W F 2:00PM 2:50PM Rabia Khan
+LAB 3 16W R 11:00AM 1:50PM Yushma Umar
+LEC 3 16W R 10:00AM 10:50AM Yushma Umar
+ECON 3403 Managing Pakistan’s Economy 4 LEC 1 16W MW 2:00PM 3:50PM Syed Ali Hasanain
+ECON 352 International Finance 4 LEC 1 16W TR 2:00PM 3:50PM Usman Elahi
+ECON 371 Public Economics 4 LEC 1 16W MW 10:00AM 11:50AM Syed Muhammad Hasan
+ECON 411 Advanced Microeconomics 4 LEC 1 16W TR 8:00AM 9:50AM Mushtaq Ahmad Khan
+ECON 414 Applied Microeconomics 4 LEC 1 16W TR 12:00PM 1:50PM Abid Aman Burki
+ECON 421 Advanced Macroeconomics 4 LEC 1 16W TR 12:00PM 1:50PM Syed Zahid Ali
+ECON 428 East Asian Economies 4 LEC 1 16W MW 4:00PM 5:50PM Ahmed M. Khalid .
+ECON 4303 Causal Inference and Research Design
+for Policy Evaluation 4 LEC 1 16W TR 2:00PM 3:50PM Tareena Musaddiq
+ECON 435 Advanced Game Theory 4 LEC 1 16W TR 4:00PM 5:50PM Amin Hussain
+ECON 4410 Issues in Economic Policy 4 LEC 1 16W TR 10:00AM 11:50AM Nadia Mukhtar Sayed
+Ijaz Nabi
+ECON 521 Macroeconomic Analysis 4 LEC 1 16W MW 11:00AM 12:50PM Syed Zahid Ali
+ECON 532 Econometrics and Research
+Methodology II 4 LEC 1 16W TR 9:00AM 10:50AM Muhammad Farooq
+Naseer
+EDU 210 Critical Debates in Education 3 LEC 1 16W TR 11:30AM 12:45PM Jasir Shahbaz
+EDU 213 Philosophy of Education 3 SEM 1 16W T 10:00AM 12:50PM Hasham Nasir
+EDU 216 Globalization and Language 3 LEC 1 16W TR 2:00PM 3:15PM Sannia Hussain
+EDU 225 Motivation and Learning 3 LEC 1 16W TR 2:00PM 3:15PM Aaishay Haque
+EDU 232 Biological Basis of Behavior 3 LEC 1 16W MW 4:00PM 5:15PM Fizza Suhail
+EDU 250 Education in the Pakistani Context 3 LEC 1 16W TR 3:30PM 4:45PM Jasir Shahbaz
+EDU 263 Quantitative Research Methods 3 LEC 1 16W MW 2:30PM 3:45PM Ahmad Ayub
+EDU 265 Introduction to Education Policy 3 LEC 1 16W MW 2:00PM 3:15PM Wajiha Saqib
+EDU 3204 Enhancing Inclusion: Exploring
+Autism and Intellectual Disability 3 LEC 1 16W TR 11:00AM 12:15PM Aaishay Haque
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 9 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+EDU 3208 Beyond the Test: Assessment for
+Learning 3 LEC 1 16W MW 3:30PM 4:45PM Ayesha Malik Khan
+EDU 3209 Mindfulness and Resilience 3 LEC 1 16W TR 4:00PM 5:15PM Fizza Suhail
+EDU 3215 Understanding Diversity in Disability 3 LEC 1 16W TR 11:00AM 12:15PM Mariam Haider
+EDU 332 Curriculum Theory and History 3 LEC 1 16W MW 12:00PM 1:15PM Joti Ghani
+EDU 345 Practicing Leadership 3 SEM 1 16W T 2:00PM 4:50PM Hasham Nasir
+EDU 346 Cultivating Authentic Leadership: A
+Journey into Self-Discovery 3 LEC 1 16W MW 11:00AM 12:15PM Muhammad Tayyab
+Iftikhar
+EDU 367 Learning Crisis and Education
+Systems: Lessons for Pakistan 3 LEC 1 16W TR 2:00PM 3:15PM Faisal Bari
+EDU 513 Learning Crisis and Education
+Systems: Lessons for Pakistan 3 w/ EDU 367
+EDU 368 Student Voice, Participation and
+Educational Change 3 SEM 1 16W M 9:00AM 11:50AM Khansa Maria
+EDU 374 Understanding Education Through
+Data 3 LEC 1 16W MW 2:00PM 3:15PM TBA
+EDU 375 Personal Productivity, Growth and
+Effectiveness 3 LEC 1 16W TR 5:00PM 6:15PM Amina Mahmood
+EDU 376 Seminar in Comparative International
+Education 3 LEC 1 16W MW 4:00PM 5:15PM Wajiha Saqib
+EDU 392 Power, Knowledge, and Education 3 SEM 1 16W M 1:30PM 4:20PM Khansa Maria
+EDU 413 What does it mean to 'be educated'? 3 SEM 1 16W M 11:00AM 1:50PM Irfan Muzaffar
+EDU 541 School Effectiveness and Development 3 SEM 1 16W T 10:00AM 12:50PM Jessica Albrent
+EDU 555 Exploring [Cultural] Diversity
+Through the Arts in Education 3 SEM 1 16W W 2:00PM 4:50PM Razia Iram Sadik
+EDU 3102 Exploring [Cultural] Diversity
+Through the Arts in Education 3 w/ EDU 555
+EDU 561 Applied Data Analysis 3 SEM 1 16W W 10:00AM 12:50PM Mohammad Mansoor
+Khan
+EDU 562 Data Lab 1 LAB 1 16W M 10:00AM 12:50PM Ahmad Ayub
+EDU 565 Foundations of Educational
+Assessment 3 SEM 1 16W F 2:00PM 4:50PM Farah Nadeem
+EDU 454 Foundations of Educational
+Assessment 3 w/ EDU 565
+EDU 623 Effective Teaching and Learning in
+Higher Education 3 LEC 1 16W TR 2:00PM 3:15PM Mariam Haider
+EDU 324 Effective Teaching and Learning in
+Higher Education 3 w/ EDU 623
+EDUX 541 School Effectiveness and Development 3 SEM 1 EDUX(Altern
+ate Sat-Sun) U 11:00AM 12:50PM Sadaf Latafat
+EDUX(Altern
+ate Sat-Sun) U 2:00PM 3:50PM Sadaf Latafat
+EDUX 543 Essential Management Tools for
+Aspiring Educational Leaders 3 SEM 1 EDUX(Altern
+ate Sat-Sun) S 11:00AM 12:50PM Bilal Ahsan Malik
+EDUX(Altern
+ate Sat-Sun) S 2:00PM 3:50PM Bilal Ahsan Malik
+EDUX 561 Applied Data Analysis 3 SEM 1 EDUX(Altern
+ate Sat-Sun) SU 9:00AM 10:50AM Mohammad Mansoor
+Khan
+EDUX 562 Data Lab 1 LAB 1 EDUX(Altern
+ate Sat-Sun) SU 4:00PM 5:50PM Ahmad Ayub
+EDUX 624 Leadership and Administration in
+Higher Education 3 SEM 1 EDUX(Altern
+ate Sat-Sun) S 11:00AM 12:50PM Sadaf Latafat
+EDUX(Altern
+ate Sat-Sun) S 2:00PM 3:50PM Sadaf Latafat
+EDUX 628 Politics and Practice of Education
+Reform 3 SEM 1 EDUX(Altern
+ate Sat-Sun) S 11:00AM 12:50PM Irfan Muzaffar
+EDUX(Altern
+ate Sat-Sun) S 2:00PM 3:50PM Irfan Muzaffar
+EE 241L Introductory Circuits Lab 2 LAB 1 16W R 9:30AM 3:20PM Muhammad Imran
+Cheema
+LAB 2 16W F 12:00PM 5:50PM Muhammad Imran
+Cheema
+EE 242 Circuits II 3 LEC 1 16W TR 5:00PM 6:15PM Naveed Ul Hassan
+EE 3002 Junior Design Studio - Robotics 3 LEC 1 16W F 11:00AM 12:50PM Hassan Jaleel
+LAB 1 16W M 2:00PM 4:50PM Hassan Jaleel
+Mudassar Ejaz
+CS 344 Junior Design Studio - Robotics 3 w/ EE 3002
+EE 310 Signals and Systems 3 LEC 1 16W MW 11:00AM 12:15PM Zubair Khalid
+CS 342 Signals and Systems 3 w/ EE 310
+EE 320 Computer Organization and Assembly
+Language 3 LEC 1 16W TR 4:00PM 5:15PM Nadeem Ahmad Khan
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 10 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+CS 320 Computer Organization and Assembly
+Language 3 w/ EE 320
+EE 324 Microcontroller and Interfacing 2 LEC 1 16W MW 10:00AM 10:50AM Hafsa Qamar
+CS 346 Microcontroller and Interfacing 2 w/ EE 324
+EE 324L Microcontroller and Interfacing Lab 1 LAB 1 16W T 9:30AM 12:20PM Hafsa Qamar
+LAB 2 16W R 9:30AM 12:20PM Hafsa Qamar
+LAB 3 16W F 9:00AM 11:50AM Hafsa Qamar
+CS 346L Microcontroller and Interfacing Lab 1 w/ EE 324L
+EE 341 Microelectronic Design 3 LEC 1 16W MW 12:30PM 1:45PM Muhammad Ali Siddiqi
+EE 356 Electrical Machines and Power
+Systems 3 LEC 1 16W TR 11:00AM 12:15PM Raheel Zafar
+EE 356L Electrical Machines and Power
+Systems Lab 1 LAB 1 16W W 2:00PM 4:50PM Raheel Zafar
+LAB 2 16W F 8:00AM 10:50AM Raheel Zafar
+LAB 3 16W M 2:00PM 4:50PM Raheel Zafar
+EE 361 Feedback Control Systems 3 LEC 1 16W MW 11:00AM 12:15PM Muhammad Tahir
+CS 345 Feedback Control Systems 3 w/ EE 361
+EE 361L Feedback Control Systems Lab 1 LAB 1 16W F 8:00AM 10:50AM Muhammad Tahir
+Mudassar Ejaz
+LAB 2 16W F 2:00PM 4:50PM Muhammad Tahir
+Mudassar Ejaz
+CS 345L Feedback Control Systems Lab 1 w/ EE 361L
+EE 434 Principles of Optics 3 LEC 1 16W TR 5:00PM 6:15PM Muhammad Imran
+Cheema
+EE 5313 Principles of Optics 3 w/ EE 434
+PHY 416 Principles of Optics 3 w/ EE 434
+PHY 5115 Principles of Optics 3 w/ EE 434
+EE 452 Power Electronics 3 LEC 1 16W TR 1:00PM 2:15PM Hafsa Qamar
+EE 552 Power Electronics 3 w/ EE 452
+EE 452L Power Electronics Lab 1 LAB 1 16W F 2:00PM 4:50PM Hafsa Qamar
+EE 552L Power Electronics Lab 1 w/ EE 452L
+EE 5205 Hardware Architectures for AI 3 LEC 1 16W TR 4:00PM 5:15PM Muhammad Adeel
+Ahmed Pasha
+EE 522 Embedded Systems 3 LEC 1 16W MW 4:00PM 5:15PM Muhammad Adeel
+Ahmed Pasha
+CS 525 Embedded Systems 3 w/ EE 522
+EE 523 VLSI Design 3 LEC 1 16W TR 2:30PM 3:45PM Shahid Masud
+EE 525 Photovoltaic Devices 3 LEC 1 16W MW 9:00AM 10:15AM Nauman Zafar Butt
+PHY 532 Photovoltaic Devices 3 w/ EE 525
+EE 557 Electricity Markets 3 LEC 1 16W TR 3:00PM 4:15PM Hassan Abbas Khan
+EE 558 Battery Energy Storage Systems 3 LEC 1 16W TR 5:00PM 6:15PM Ijaz Haider Naqvi
+EE 563 Convex Optimization 3 LEC 1 16W MW 4:00PM 5:15PM Hassan Mohy-ud-Din
+CS 548 Convex Optimization 3 w/ EE 563
+MATH 325 Convex Optimization 3 w/ EE 563
+EE 584 Recent Developments in Blockchain
+Technology 3 LEC 1 16W F 3:00PM 4:50PM Naveed Ul Hassan
+Zartash Afzal Uzmi
+Basit Shafiq
+RAC 1 16W F 5:00PM 5:50PM Naveed Ul Hassan
+Zartash Afzal Uzmi
+Basit Shafiq
+CS 589 Recent Developments in Blockchain
+Technology 3 w/ EE 584
+EMBA 5012 Managerial Accounting and Control
+Systems 1 LEC 1 M03 FSU 2:35PM 4:40PM TBA
+EMBA 5021 Managerial Finance 1 LEC 1 M03 FSU 11:05AM 1:10PM TBA
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 11 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+EMBA 5031 Operations and Supply Chain
+Management 1 LEC 1 M02 SU 11:05AM 1:10PM Muhammad Shakeel
+Sadiq Jajja
+EMBA 5033 Innovation and Technology
+Management 1 LEC 1 M03 FSU 8:30AM 10:35AM TBA
+EMBA 5051 Managing People 1 LEC 1 M02 SU 8:30AM 10:35AM Jawad Sarwar Naqvi
+Syed
+EMBA 5053 Leading Organizations 1 LEC 1 M05 SU 5:00PM 7:05PM Ghulam Ali Arain
+EMBA 5111 Managerial Economics 1 LEC 1 M02 SU 2:35PM 4:40PM Choudhry Tanveer
+Shehzad
+EMBA 6241 Business Ethics 0.5 LEC 1 M05 SU 11:05AM 1:10PM Jawad Sarwar Naqvi
+Syed
+EMBA 6304 Business Strategy 1 LEC 1 M05 SU 2:35PM 4:40PM Ehsan Ul Haque
+ENGG 100 Design and Measurement Lab 2 LAB 1 16W T 10:00AM 2:50PM Nauman Zafar Butt
+LEC 1 16W T 9:00AM 9:50AM Nauman Zafar Butt
+LAB 2 16W W 9:00AM 1:50PM Nauman Ahmad Zaffar
+LEC 2 16W W 8:00AM 8:50AM Nauman Ahmad Zaffar
+LAB 3 16W T 9:00AM 1:50PM Muhammad Hamza
+Humayun
+Aeysha Khalique
+LEC 3 16W T 8:00AM 8:50AM Muhammad Hamza
+Humayun
+Aeysha Khalique
+LAB 4 16W W 12:00PM 4:50PM Muhammad Hamza
+Humayun
+Muhammad Faryad
+LEC 4 16W W 11:00AM 11:50AM Muhammad Hamza
+Humayun
+Aeysha Khalique
+LAB 5 16W W 12:00PM 4:50PM Usman Bin Shahid
+Hafiz Muhammad Afzal
+LEC 5 16W W 11:00AM 11:50AM Usman Bin Shahid
+Hafiz Muhammad Afzal
+ENGG 563 Advanced Topics in Climate Science
+and Modeling 3 LEC 1 16W MW 9:00AM 10:15AM Zubair Khalid
+ENGL 1111 The Word and the World 4 LEC 1 16W TR 12:00PM 1:50PM Furrukh A. Khan
+ENGL 2713 Literature of Conflict 4 LEC 1 16W TR 4:30PM 6:20PM Furrukh A. Khan
+POL 213 Literature of Conflict 4 w/ ENGL 2713
+ENGL 2811
+Rethinking the Politics of Harem in
+Literature: Women, Islam, and
+Gendered Spaces
+4 LEC 1 16W MW 12:00PM 1:50PM Sadia Zulfiqar
+GSS 262
+Rethinking the Politics of Harem in
+Literature: Women, Islam, and
+Gendered Spaces
+4 w/ ENGL 2811
+ENGL 2861 Introduction to English Poetry: Canons
+and Close Reading 4 LEC 1 16W TR 2:00PM 3:50PM Raniya Hosain
+ENGL 3151 End of Nature: Disaster and
+Geopolitics in Environmental Fiction 4 LEC 1 16W TR 10:00AM 11:50AM Saba Pirzadeh
+ENV 332 End of Nature: Disaster and
+Geopolitics in Environmental Fiction 4 w/ ENGL 3151
+ENGL 3355 The Female Gothic 4 LEC 1 16W MW 10:00AM 11:50AM Raniya Hosain
+GSS 3604 The Female Gothic 4 w/ ENGL 3355
+ENGL 3852 Strange Horizons: Speculative Fictions
+and Other Worlds 4 LEC 1 16W MW 2:00PM 3:50PM Tom Edward Sewel
+ENV 102 Introduction to Environmental Studies 4 LEC 1 16W MW 12:00PM 1:50PM Sana Khosa
+ENV 210 Methods in Environmental Studies 4 LEC 1 16W TR 12:00PM 1:50PM Fazilda Nabeel
+ENV 334 Politics of Water 4 LEC 1 16W TR 2:00PM 3:50PM Fazilda Nabeel
+POL 355 Politics of Water 4 w/ ENV 334
+ENV 342 Environmentalism and Development 4 LEC 1 16W TR 4:00PM 5:50PM Maryam Ibrahim
+SOC 324 Environmentalism and Development 4 w/ ENV 342
+FINN 100 Principles of Finance 3 LEC 1 16W TR 9:30AM 10:45AM Bushra Naqvi
+LEC 2 16W TR 11:00AM 12:15PM Bushra Naqvi
+LEC 3 16W MW 9:30AM 10:45AM Salman Khan
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 12 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 4 16W MW 11:00AM 12:15PM Salman Khan
+LEC 5 16W TR 2:00PM 3:15PM Zainab Mehmood
+LEC 6 16W TR 3:30PM 4:45PM Zainab Mehmood
+LEC 7 16W MW 8:00AM 9:15AM Syed Hashim Mahmood
+Ali
+LEC 8 16W MW 3:30PM 4:45PM Syed Hashim Mahmood
+Ali
+LEC 9 16W MW 5:00PM 6:15PM Syed Hashim Mahmood
+Ali
+FINN 200 Intermediate Finance 3 LEC 1 16W MW 11:00AM 12:15PM Seyyed Fazal Jawad
+FINN 222 Introduction to Mathematics of
+Finance 3 LEC 1 16W MW 9:30AM 10:45AM Ayesha Ahmad
+FINN 242 Islamic Capital Markets and
+Instruments 3 LEC 1 16W MW 2:00PM 3:15PM Talha Farrukh
+FINN 243 Fintech Revolution: Market Disruption
+and Emerging Opportunities 3 LEC 1 16W MW 12:30PM 1:45PM Syed Hashim Mahmood
+Ali
+FINN 321 Econometrics 3 LEC 1 16W TR 3:30PM 4:45PM Syed Aun Raza Rizvi
+FINN 341A Financial Institutions and Markets 3 LEC 1 16W MW 12:30PM 1:45PM Samir Ahmed
+FINN 353 Investments 3 LEC 1 16W MW 12:30PM 1:45PM Talha Farrukh
+FINN 372 Actuarial Sciences and Insurance 3 LEC 1 16W TR 12:30PM 1:45PM Nauman Afzal Cheema
+FINN 400 Applied Corporate Finance 3 LEC 1 16W TR 11:00AM 12:15PM Syed Aun Raza Rizvi
+LEC 2 16W TR 9:30AM 10:45AM Syed Aun Raza Rizvi
+FINN 422 Quantitative Finance 4 LEC 1 16W TR 5:00PM 6:30PM Sultan Sial
+LAB 1 16W T 3:30PM 4:20PM Sultan Sial
+MATH 449 Quantitative Finance 4 w/ FINN 422
+MATH 524 Advanced Quantitative Finance 4 w/ FINN 422
+FINN 441 Islamic Banking and Finance 3 LEC 1 16W TR 2:00PM 3:15PM Saad Azmat
+FINN 453 Financial Derivatives 3 LEC 1 16W MW 11:00AM 12:15PM Ayesha Ahmad
+FINN 454 Portfolio Management 3 LEC 1 16W MW 11:00AM 12:15PM Hamayoon Shah
+FMG 6101 Financial Institutions and Markets 3 LEC 1 MS2 FSU 4:30PM 6:30PM Choudhry Tanveer
+Shehzad
+FMG 6201 Corporate Finance and Valuation 3 LEC 1 MS2 FSU 11:00AM 1:00PM Fazal Jawad Seyyed
+FMG 6301 Investments and Portfolio Management 3 LEC 1 MS2 FSU 2:00PM 4:00PM Syed Kumail Abbas
+Rizvi
+FMG 6401 Entrepreneurial Finance and Venture
+Capital 3 LEC 1 MS2 FSU 8:30AM 10:30AM Salman Khan
+GSL 102 Chinese Language for Beginners (HSK
+Level 1) 4 SEM 1 16W MW 9:00AM 10:50AM Hui Qi
+GSS 210 Introduction to Gender and Sexuality
+Studies 4 LEC 1 16W MW 8:00AM 9:50AM Maria Amir
+SOC 265 Introduction to Gender and Sexuality
+Studies 4 w/ GSS 210
+GSS 302 Feminist Theory 4 LEC 1 16W MW 2:00PM 3:50PM Sameera Abbas
+SOC 363 Feminist Theory 4 w/ GSS 302
+GSS 375 Maternal Figures and National Fictions
+in the Anglophone World 4 LEC 1 16W MW 4:00PM 5:50PM Sameera Abbas
+ENGL 3811 Maternal Figures and National Fictions
+in the Anglophone World 4 w/ GSS 375
+HIST 124 The World Since 1453 4 LEC 1 16W TR 10:00AM 11:50AM Waqar Zaidi
+HIST 127 A Peoples History of Pakistan 4 LEC 1 16W MW 4:00PM 5:50PM Ilyas Ahmad Chattha
+HIST 2112
+Mughal Monuments of Lahore:
+Appropriation, Conservation and
+Tourism
+4 LEC 1 16W TR 2:00PM 3:50PM Nadhra Shahbaz Naeem
+Khan
+HIST 2202 The Indian Ocean 4 LEC 1 16W TR 2:00PM 3:50PM Ameem Lutfi
+ANTH 287 The Indian Ocean 4 w/ HIST 2202
+HIST 2211 Modern East Asian History 4 LEC 1 16W TR 12:00PM 1:50PM Hassan Haider Karrar
+HIST 2213 Foundations of Modern South Asian
+History 4 LEC 1 16W MW 2:00PM 3:50PM Ali Usman Qasmi
+HIST 2322 A Brief history of Evil 4 LEC 1 16W MW 12:00PM 1:50PM Muhammad Ali Raza
+HIST 3202 Civil War in the 20th Century 4 LEC 1 16W MW 12:00PM 1:50PM Ilyas Ahmad Chattha
+POL 389 Civil War in the 20th Century 4 w/ HIST 3202
+HIST 3219 Capitalism: A History 4 LEC 1 16W MW 4:00PM 5:50PM Waqar Zaidi
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 13 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+HIST 329 The Cold War 4 LEC 1 16W TR 10:00AM 11:50AM Hassan Haider Karrar
+HIST 343 Progress and its Discontents 4 LEC 1 16W TR 2:00PM 3:50PM Mian Muhammad
+Nauman Faizi
+Muhammad Ali Raza
+REL 316 Progress and its Discontents 4 w/ HIST 343
+HIST 4204 After the Page: Urdu Print Histories in
+the Digital Age 4 LEC 1 16W MW 1:00PM 2:50PM Saman Tariq Malik
+CLCA 4422 After the Page: Urdu Print Histories in
+the Digital Age 4 w/ HIST 4204
+HIST 4303 Ethnographies of the Past 4 LEC 1 16W MW 10:00AM 11:50AM Ameem Lutfi
+ANTH 482 Ethnographies of the Past 4 w/ HIST 4303
+HMI 6103 Leadership Challenges in Healthcare 1.5 LEC 1 MS2-HMIFirst Half FSU 8:30AM 10:30AM Muhammad Ghufran
+Ahmad
+HMI 6104 Human Resource Management in
+Healthcare 1.5 LEC 1 MS2-HMISecond Half FSU 8:30AM 10:30AM Jawad Sarwar Naqvi
+Syed
+HMI 6201 Innovation and Entrepreneurship in
+Healthcare 3 LEC 1 MS2 FSU 11:00AM 1:00PM Ehsan Ul Haque
+HMI 6204A Advanced Analytics Healthcare - I 1.5 LEC 1 MS2-HMISecond Half FSU 4:30PM 6:30PM Tabjeel Ashraf
+HMI 6205 Healthcare Informatics, Digitalization,
+and AI 1.5 LEC 1 MS2-HMIFirst Half FSU 4:30PM 6:30PM Anjum Fayyaz
+Sheikh Badar
+Khushnood
+HSS 101 First Year Advising Tutorial 0.5 LEC 1 16W F 10:00AM 12:50PM TBA
+LEC 2 16W F 10:00AM 12:50PM TBA
+LEC 3 16W F 10:00AM 12:50PM TBA
+LEC 4 16W F 10:00AM 12:50PM TBA
+LEC 5 16W F 10:00AM 12:50PM TBA
+LEC 6 16W F 10:00AM 12:50PM TBA
+LEC 7 16W F 10:00AM 12:50PM TBA
+LEC 8 16W F 10:00AM 12:50PM TBA
+LEC 9 16W F 10:00AM 12:50PM TBA
+LEC 10 16W F 10:00AM 12:50PM TBA
+LEC 11 16W F 10:00AM 12:50PM TBA
+LEC 12 16W F 10:00AM 12:50PM TBA
+LEC 13 16W F 10:00AM 12:50PM TBA
+LEC 14 16W F 10:00AM 12:50PM TBA
+LEC 15 16W F 10:00AM 12:50PM TBA
+LEC 16 16W F 10:00AM 12:50PM TBA
+LEC 17 16W F 10:00AM 12:50PM TBA
+LEC 18 16W F 10:00AM 12:50PM TBA
+LEC 19 16W F 10:00AM 12:50PM TBA
+LEC 20 16W F 10:00AM 12:50PM TBA
+LEC 21 16W F 10:00AM 12:50PM TBA
+HUM 513 Material Culture and Object Histories 3 SEM 1 16W W 3:30PM 6:20PM Nadhra Shahbaz Naeem
+Khan
+HUM 532 Orientalism and its Consequences: A
+case study of Ibn Khaldun 3 SEM 1 16W F 2:00PM 4:50PM Baqar Hassan Syed
+HUM 542 Women’s Labor in South Asia:
+Literature, theory, and history 3 SEM 1 16W R 2:00PM 4:50PM Sameera Abbas
+LANG 1204 Kashmiri I 4 LEC 1 16W MW 4:00PM 5:50PM Khawaja Zahid Aziz
+LANG 122 Introduction to Balochi Language 4 LEC 1 16W TR 4:00PM 5:50PM Hameed Ullah
+LANG 123 Introduction to Punjabi Language 4 LEC 1 16W TR 2:00PM 3:50PM Zahid Hussain
+LANG 124 Introduction to Arabic Language 4 LEC 1 16W MW 4:30PM 6:20PM Hafiz Abdul Qadeer
+LEC 2 16W TR 4:30PM 6:20PM Hafiz Abdul Qadeer
+LANG 127 Introduction to Persian Language 4 LEC 1 16W TR 12:00PM 1:50PM Samina Arifa
+LEC 2 16W TR 2:30PM 4:20PM Samina Arifa
+LANG 128 Sindhi for Non-Sindhi Speakers 4 LEC 1 16W MW 4:00PM 5:50PM Ashok Kumar Khatri
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 14 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 2 16W TR 4:00PM 5:50PM Ashok Kumar Khatri
+LANG 129 Pashto for Non-Native Speakers 4 LEC 1 16W MW 11:00AM 12:50PM Imad .
+LEC 2 16W TR 11:00AM 12:50PM Imad .
+LANG 2207 Enhancing Urdu Reading and Writing
+Skills 4 LEC 1 16W MW 12:00PM 1:50PM Zahid Hussain
+LANG 2209 Classical Sanskrit: Intermediate Level 4 LEC 1 16W MW 4:30PM 6:20PM Shahid Rasheed
+CLCA 2423 Classical Sanskrit: Intermediate Level 4 w/ LANG 2209
+HIST 293 Classical Sanskrit: Intermediate Level 4 w/ LANG 2209
+LAW 101 Introduction to Legal Reasoning 4 LEC 1 16W TR 4:00PM 5:50PM Madiha Talat
+LAW 102 Introduction to Pakistan Legal System 4 LEC 1 16W MW 10:00AM 11:50AM Summaiya Zaidi
+LAW 210 Concept of Law 4 LEC 1 16W TR 12:00PM 1:50PM Aisha Ahmad
+LEC 2 16W MW 10:00AM 11:50AM Sarah Humayun
+LEC 3 16W MW 2:00PM 3:50PM Sarah Humayun
+LAW 220 Contracts 4 LEC 1 16W TR 4:00PM 5:50PM Saad Amir
+LEC 2 16W TR 4:00PM 5:50PM Syeda Zehra Zaidi
+LEC 3 16W MW 12:00PM 1:50PM Syeda Zehra Zaidi
+LEC 4 16W TR 1:30PM 3:20PM Saad Amir
+LAW 223 Commercial Law 4 LEC 1 16W MW 8:00AM 9:50AM Uzair Kayani
+LEC 2 16W MW 10:00AM 11:50AM Sheharyar Sikander
+Hamid
+LEC 3 16W MW 12:00PM 1:50PM Faiza .
+LAW 224 Property Law 4 LEC 1 16W TR 2:00PM 3:50PM Ahmed Hasan Khan
+LEC 2 16W TR 4:00PM 5:50PM Ahmed Hasan Khan
+LAW 225 Islamic Legal Theory 4 LEC 1 16W TR 12:00PM 1:50PM Abdul Rahman Mustafa
+LEC 2 16W TR 10:00AM 11:50AM Abdul Rahman Mustafa
+LEC 3 16W TR 12:00PM 1:50PM Syed Zainuddin Moulvi
+REL 219 Islamic Legal Theory 4 w/ LAW 225
+LAW 232 Public Law 4 LEC 1 16W MW 10:00AM 11:50AM Adnan Sattar
+LEC 2 16W MW 12:00PM 1:50PM Muhammad Azeem
+LEC 3 16W MW 3:00PM 4:50PM Zaki Rahman
+LAW 240 Criminal Law 4 LEC 1 16W MW 8:00AM 9:50AM Angbeen Atif Mirza
+LEC 2 16W TR 10:00AM 11:50AM Marva Khan
+LEC 3 16W MW 4:00PM 5:50PM Hammad Saeed
+LEC 4 16W TR 4:00PM 5:50PM Aiyan Tariq Bhutta
+LAW 320 Equity, Specific Relief and Trusts 4 LEC 1 16W TR 8:00AM 9:50AM Azwar Shakeel
+LAW 3225 Cross Border Transactions in Asia 4 LEC 1 16W TR 2:00PM 3:50PM Faisal Habib Khan
+LAW 3226
+Artificial Intelligence and Law:
+Science, Jurisprudence, Profession, and
+Legal Education
+4 LEC 1 16W MW 11:00AM 12:50PM Syed Mansoor Ali Shah
+Syed Mohammed
+Hussain
+LAW 3227 Advanced Corporate Law and
+Governance 4 LEC 1 16W TR 4:00PM 5:50PM Sheharyar Sikander
+Hamid
+MGMT 267 Advanced Corporate Law and
+Governance 4 w/ LAW 3227
+LAW 323 Tax Law 4 LEC 1 16W TR 4:00PM 5:50PM Akhtar Ali
+Asim Zulfiqar Ali
+LAW 3505 The Law of the Sea 4 LEC 1 16W MW 8:00AM 9:50AM Faten Loussaief
+LAW 3506 Advanced Business Law I 4 LEC 1 16W TR 4:00PM 5:50PM TBA
+LAW 3507 Advanced Business Law II 4 LEC 1 16W MW 8:00AM 9:50AM TBA
+LAW 3611 Family Law 4 LEC 1 16W TR 4:00PM 5:50PM Sahar Zareen Bandial
+LEC 2 16W MW 4:00PM 5:50PM Fahad Malik
+LAW 396 International Environmental Law 4 LEC 1 16W TR 10:00AM 11:50AM Sikandar Ahmed Shah
+LAW 4103 Martial Law 2 SEM 1 16W F 10:00AM 11:50AM Sadaf Aziz
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 15 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LAW 426 Marxist Theories of Law 4 LEC 1 16W TR 2:00PM 3:50PM Aisha Ahmad
+LAW 4308 Law, Technology and the Regulation
+of Social Media 4 LEC 1 16W TR 2:00PM 3:50PM Muhammad Hassan
+Abdullah Niazi
+LAW 4507 Refugee Law and Migration 4 LEC 1 16W TR 12:00PM 1:50PM Madiha Talat
+POL 452 Refugee Law and Migration 4 w/ LAW 4507
+LAW 4508 International Commercial Arbitration 4 LEC 1 16W TR 11:00AM 12:50PM Syed Mansoor Ali Shah
+LAW 4513 Constitutionalization of Gender in
+Pakistan 4 LEC 1 16W MW 2:00PM 3:50PM Marva Khan
+GSS 442 Constitutionalization of Gender in
+Pakistan 4 w/ LAW 4513
+LAW 470 Evidence 4 LEC 1 16W MW 4:00PM 5:50PM Muhammad Azeem
+LEC 2 16W MW 12:00PM 1:50PM Fahad Malik
+LAW 472 Criminal Procedure 4 LEC 1 16W MW 4:00PM 5:50PM Haider Rasul Mirza
+LAW 4906 LUMS Law Clinic 4 LEC 1 16W MW 10:00AM 11:50AM Maira Mumtaz
+LAW 4922 Human Rights Clinic I 4 SEM 1 16W F 2:00PM 5:50PM Sadaf Aziz
+LAW 4924 Prison Paralegal Clinic 4 LEC 1 16W MW 4:00PM 5:50PM Maira Mumtaz
+Muhammad Qadeer
+Alam
+LAW 4926 Advanced Public Law I 3 LEC 1 16W TR 12:30PM 1:45PM TBA
+LAW 4927 Advanced Public Law II 4 LEC 1 16W TR 4:00PM 5:50PM TBA
+LAW 500 Legal Research and Methodology 3 LEC 1 16W MW 4:00PM 5:15PM Raza Saeed
+LAW 583 Advanced Topics in Constitutional
+Law 3 LEC 1 16W WF 10:00AM 11:15AM TBA
+LAW D130 General Laws - I 0.5 LEC 1 6W2 - FBR MW 8:30AM 10:30AM Saad Amir
+Syeda Zehra Zaidi
+LEC 2 6W2 - FBR MW 2:00PM 4:00PM Sheharyar Sikander
+Hamid
+MATH 001 Conway Seminars LEC 1 16W MW 4:00PM 4:50PM Imran Anwar
+Shaheen Nazir
+Waqas Ali Azhar
+Haniya Azam
+Adnan Khan
+MATH 101 Calculus I 3 LEC 1 16W TR 11:30AM 12:45PM Mariam Siddiq Alvi
+LEC 2 16W MW 8:00AM 9:15AM Rehan Akber
+LEC 3 16W TR 8:00AM 9:15AM Ameer Hamza
+MATH 102 Calculus II 3 LEC 1 16W MWF 12:00PM 12:50PM Arhum Naseem
+Khawaja
+MATH 120 Linear Algebra with Differential
+Equations 3 LEC 1 16W TR 8:00AM 9:15AM Ali Ashher Zaidi
+LEC 2 16W TR 5:00PM 6:15PM Ali Ashher Zaidi
+MATH 120H Linear Algebra I (Honours) 3 LEC 1 16W TR 10:00AM 11:15AM Waqas Ali Azhar
+Adnan Khan
+MATH 205 Introduction to Analysis I 3 LEC 1 16W TR 4:30PM 5:45PM Waqas Ali Azhar
+MATH 230 Probability 3 LEC 1 16W TR 3:00PM 4:15PM Reza Abdolmaleki
+LEC 2 16W TR 8:00AM 9:15AM Sultan Sial
+MATH 3110 Introduction to Differential Geometry 3 LEC 1 16W TR 4:00PM 5:15PM Shaheen Nazir
+MATH 320 Algebra I 3 LEC 1 16W MW 10:00AM 11:15AM Haniya Azam
+Shaheen Nazir
+MATH 4102 Qualitative Differential Equation 3 LEC 1 16W MW 11:00AM 12:15PM Adnan Khan
+MATH 510 Advanced Qualitative Differential
+Equation 3 w/ MATH 4102
+MATH 419 Method of Applied Mathematics I 3 LEC 1 16W MW 5:00PM 6:15PM Adnan Khan
+Sultan Sial
+MATH 515 Method of Applied Mathematics I 3 w/ MATH 419
+MATH 429 Algebraic Topology 3 LEC 1 16W MW 12:30PM 1:45PM Haniya Azam
+MATH 528 Advanced Algebraic Topology 3 w/ MATH 429
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 16 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+MATH 445 Operations Research II 3 LEC 1 16W MW 8:00AM 9:15AM Kamran Rashid
+MATH 548 Operational Research II 3 w/ MATH 445
+MATH 501 Mathematical Analysis 3 LEC 1 16W TR 8:00AM 9:15AM Shaheen Nazir
+MBA 5022 Financial Management 1 LEC 1 16W (oWks) TR 11:05AM 1:10PM Syed Mubashir Ali
+16W (eWks) TR 2:35PM 4:40PM Syed Mubashir Ali
+LEC 2 16W (oWks) TR 2:35PM 4:40PM Syed Mubashir Ali
+16W (eWks) TR 11:05AM 1:10PM Syed Mubashir Ali
+MBA 5101 Business Ethics and Islam 0.5 LEC 1 8W2 (oWks) TR 8:30AM 10:35AM Muhammad Azfar Nisar
+8W2 (eWks) TR 11:05AM 1:10PM Muhammad Azfar Nisar
+LEC 2 8W2 (oWks) TR 11:05AM 1:10PM Muhammad Azfar Nisar
+8W2 (eWks) TR 8:30AM 10:35AM Muhammad Azfar Nisar
+MBA 5111 Managerial Economics 1 LEC 1 16W (oWks) MW 8:30AM 10:35AM Choudhry Tanveer
+Shehzad
+16W (eWks) MW 11:05AM 1:10PM Choudhry Tanveer
+Shehzad
+LEC 2 16W (oWks) MW 11:05AM 1:10PM Choudhry Tanveer
+Shehzad
+16W (eWks) MW 8:30AM 10:35AM Choudhry Tanveer
+Shehzad
+MBA 5184 Business Intelligence 0.5 LEC 1 8W2 (oWks) MW 11:05AM 1:10PM Ussama Yaqub
+8W2 (eWks) MW 2:35PM 4:40PM Ussama Yaqub
+LEC 2 8W2 (oWks) MW 2:35PM 4:40PM Ussama Yaqub
+8W2 (eWks) MW 11:05AM 1:10PM Ussama Yaqub
+MBA 5202 Managerial Accounting and Control 0.5 LEC 1 8W1 (oWks) TR 2:35PM 4:40PM Muhammad Junaid
+Ashraf
+8W1 (eWks) TR 8:30AM 10:35AM Muhammad Junaid
+Ashraf
+LEC 2 8W1 (oWks) TR 8:30AM 10:35AM Muhammad Junaid
+Ashraf
+8W1 (eWks) TR 2:35PM 4:40PM Muhammad Junaid
+Ashraf
+MBA 5702 Decision Analysis 0.5 LEC 1 8W1 (oWks) MF 11:05AM 1:10PM Sheikh Attique Ur
+Rehman
+8W1 (eWks) MF 2:35PM 4:40PM Sheikh Attique Ur
+Rehman
+LEC 2 8W1 (oWks) MF 2:35PM 4:40PM Sheikh Attique Ur
+Rehman
+8W1 (eWks) MF 11:05AM 1:10PM Sheikh Attique Ur
+Rehman
+MBA 5703 Operations Management Fundamentals 0.5 LEC 1 8W1 (oWks) MW 5:00PM 7:05PM Hassan Rauf Chaudhry
+8W1 (eWks) MW 8:30AM 10:35AM Hassan Rauf Chaudhry
+LEC 2 8W1 (oWks) MW 8:30AM 10:35AM Hassan Rauf Chaudhry
+8W1 (eWks) MW 5:00PM 7:05PM Hassan Rauf Chaudhry
+MBA 5704 Operations Management-Technology,
+Innovation and Emerging Trends 0.5 LEC 1 8W2 (oWks) MW 2:35PM 4:40PM TBA
+8W2 (eWks) MW 8:30AM 10:35AM TBA
+LEC 2 8W2 (oWks) MW 8:30AM 10:35AM TBA
+8W2 (eWks) MW 2:35PM 4:40PM TBA
+MBA 5801 Business Strategy 0.5 LEC 1 8W1 (oWks) TR 8:30AM 10:35AM Salma Zaman
+8W1 (eWks) TR 11:05AM 1:10PM Salma Zaman
+LEC 2 8W1 (oWks) TR 11:05AM 1:10PM Salma Zaman
+8W1 (eWks) TR 8:30AM 10:35AM Salma Zaman
+MBA 5902 My Startup 0.5 LEC 1 8W2 F 8:00AM 1:00PM Muhammad Shehryar
+Shahid
+LEC 2 8W2 F 2:00PM 7:00PM TBA
+MECO 111 Principles of Microeconomics 3 LEC 1 16W TR 3:30PM 4:45PM Rabia Khan
+MECO 121 Principles of Macroeconomics 3 LEC 1 16W MW 8:00AM 9:15AM Misbah Tanveer
+Chaudhry
+LEC 2 16W MW 9:30AM 10:45AM Misbah Tanveer
+Chaudhry
+LEC 3 16W TR 3:30PM 4:45PM Sana Sami
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 17 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 4 16W MW 2:00PM 3:15PM Sana Sami
+LEC 5 16W MW 3:30PM 4:45PM Sana Sami
+LEC 6 16W MW 8:00AM 9:15AM Abid Raza Khan
+LEC 7 16W MW 3:30PM 4:45PM Abid Raza Khan
+LEC 8 16W TR 8:00AM 9:15AM Abid Raza Khan
+LEC 9 16W MW 5:00PM 6:15PM Abid Raza Khan
+MGMT 142 Principles of Management 3 LEC 1 16W MW 8:00AM 9:15AM Muhammad Aneeq
+Ismail
+LEC 2 16W TR 2:00PM 3:15PM Anwar Khurshid
+LEC 3 16W TR 12:30PM 1:45PM Fizza Khalid Chaudhry
+MGMT 212 Business Communication 3 LEC 1 16W TR 9:30AM 10:45AM Mehroz Sajjad
+LEC 2 16W TR 11:00AM 12:15PM Mehroz Sajjad
+LEC 3 16W MW 2:00PM 3:15PM Anjum Fayyaz
+LEC 4 16W MW 9:30AM 10:45AM Anjum Fayyaz
+LEC 5 16W TR 3:30PM 4:45PM Jazib Zahir
+LEC 6 16W TR 9:30AM 10:45AM Jazib Zahir
+MGMT 213 Business Chinese 3 LEC 1 16W TR 12:30PM 1:45PM Hui Qi
+MGMT 242 Business Ethics and Corporate Social
+Responsibility 3 LEC 1 16W TR 2:00PM 3:15PM Asif Iftikhar
+LEC 2 16W TR 3:30PM 4:45PM Asif Iftikhar
+LEC 3 16W TR 5:00PM 6:15PM Asif Iftikhar
+MGMT 243 Public Administration 3 LEC 1 16W MW 12:30PM 1:45PM Mohsin Bashir
+MGMT 244 Reforming The Public Sector 3 LEC 1 16W TR 2:00PM 3:15PM Muhammad Ajmal
+MGMT 247 Public Financial Management 3 LEC 1 16W TR 2:00PM 3:15PM Sajid Siddique
+MGMT 252 Logic and Critical Thinking 3 LEC 1 16W TR 11:00AM 12:15PM Razi Allah Lone
+LEC 2 16W TR 12:30PM 1:45PM Razi Allah Lone
+LEC 3 16W TR 3:30PM 4:45PM Muhammad Shabbir
+Ahsen
+LEC 4 16W MW 3:30PM 4:45PM Muhammad Shabbir
+Ahsen
+LEC 5 16W MW 11:00AM 12:15PM Amber Riaz
+LEC 6 16W TR 9:30AM 10:45AM Ayesha Masood
+MGMT 260 Business Law 3 LEC 1 16W MW 8:00AM 9:15AM Ali Sultan
+LEC 2 16W MW 9:30AM 10:45AM Ali Sultan
+LEC 3 16W MW 11:00AM 12:15PM Ali Sultan
+MGMT 283 Fundamentals of Hospitality
+Management 3 LEC 1 16W MW 2:00PM 3:15PM Shireen Waheed
+MGMT 284 Foundations of Entrepreneurship 3 LEC 1 16W MW 12:30PM 1:45PM Fizza Kanwal
+MGMT 362
+Rethinking Policy: Critical
+Perspectives on Pakistan's Agricultural
+Development
+3 LEC 1 16W TR 8:00AM 9:15AM Muhammad Ahsan Rana
+MGMT 373 Personal Effectiveness 3 LEC 1 16W MW 3:30PM 4:45PM Adnan Zahid
+MGMT 384 Entrepreneurship and Management in
+the Restaurant Industry 3 LEC 1 16W MW 5:00PM 6:15PM Shireen Waheed
+MGMT 389 Fashion Management 3 LEC 1 16W MW 5:00PM 6:15PM Sahar Atif
+MGMT 400 Strategic Business Management 3 LEC 1 16W MW 12:30PM 1:45PM Anjum Fayyaz
+LEC 2 16W MW 3:30PM 4:45PM Anjum Fayyaz
+LEC 3 16W MW 2:00PM 3:15PM Adnan Zahid
+MGMT 462 Modern Thought in Social Policy 3 LEC 1 16W TR 12:30PM 1:45PM Muhammad Ahsan Rana
+MGMT 481 Entrepreneurship 3 LEC 1 16W MW 3:30PM 4:45PM Sahar Atif
+MGMT D100 Communication Skills for Revenue
+Officers 0.5 LEC 1 6W1 - FBR MW 2:00PM 4:00PM Mehroz Sajjad
+LEC 2 6W1 - FBR MW 4:00PM 6:00PM Mehroz Sajjad
+MGMT D110 Enforcement and Border Management 1 LEC 1 12W - FBR RF 2:00PM 4:00PM Syed Muhammad Hasan
+MGMT D120 Export Operations, Transit and
+Transshipment 1 LEC 1 12W - FBR RF 4:00PM 6:00PM Syed Muhammad Hasan
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 18 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+MKTG 201 Principles of Marketing 3 LEC 1 16W TR 9:30AM 10:45AM Aaminah Zaman Malik
+LEC 2 16W TR 11:00AM 12:15PM Aaminah Zaman Malik
+LEC 3 16W MW 9:30AM 10:45AM Komal Zain
+LEC 4 16W MW 11:00AM 12:15PM Komal Zain
+LEC 5 16W TR 9:30AM 10:45AM Saima Mujtaba Rana
+MKTG 302 Digital Marketing 3 LEC 1 16W TR 9:30AM 10:45AM Komal Zain
+MKTG 322 Sales Force Management 3 LEC 1 16W TR 5:00PM 6:15PM Muhammad Luqman
+Awan
+MKTG 323 Channel Management 3 LEC 1 16W TR 3:30PM 4:45PM Muhammad Luqman
+Awan
+MKTG 324 Integrated Marketing Communications 3 LEC 1 16W TR 11:00AM 12:15PM Saima Mujtaba Rana
+MKTG 332 Consumer Behaviour 3 LEC 1 16W MW 2:00PM 3:15PM Ateeq Abdul Rauf
+MKTG 343 Marketing Models 3 LEC 1 16W MW 3:30PM 4:45PM Muhammad Asim
+MKTG 344 Data Driven Marketing 3 LEC 1 16W TR 12:30PM 1:45PM Mohammad Haroon
+Khan Tarar
+MKTG 345 Data Analytics for New Product
+Development 3 LEC 1 16W TR 12:30PM 1:45PM Muhammad Asim
+MKTG 392 Brand Management 3 LEC 1 16W MW 12:30PM 1:45PM Moeen Naseer Butt
+ORSC 201 Organizational Behaviour 3 LEC 1 16W MW 9:30AM 10:45AM Muhammad Abdur
+Rahman Malik
+LEC 2 16W MW 11:00AM 12:15PM Muhammad Abdur
+Rahman Malik
+LEC 3 16W TR 8:00AM 9:15AM Muhammad Aneeq
+Ismail
+LEC 4 16W MW 2:00PM 3:15PM Muhammad Aneeq
+Ismail
+LEC 5 16W MW 2:00PM 3:15PM Anwar Khurshid
+LEC 6 16W MW 8:00AM 9:15AM Fizza Kanwal
+ORSC 341 Human Resource Management 3 LEC 1 16W MW 8:00AM 9:15AM Faiza Ali
+ORSC 8101 Seminar in Organizational Behavior 3 SEM 1 16W W 10:00AM 1:00PM Faiza Ali
+PHIL 132 Introduction to Logic 4 LEC 1 16W MW 12:00PM 1:50PM Muhammad Shabbir
+Ahsen
+PHIL 213 History of Western Philosophy from
+Descarte to Kant 4 LEC 1 16W TR 10:00AM 11:50AM Muhammad Shabbir
+Ahsen
+PHIL 352 Philosophy of Psychology 4 LEC 1 16W MW 3:30PM 4:45PM Amber Riaz
+16W F 11:00AM 11:50AM Amber Riaz
+PSY 3002 Philosophy of Psychology 4 w/ PHIL 352
+PHY 104 Modern Physics 4 LEC 1 16W MW 2:00PM 3:15PM Adam Zaman Chaudhry
+RAC 1 16W R 1:00PM 1:50PM Adam Zaman Chaudhry
+LEC 2 16W TR 3:30PM 4:45PM Adam Zaman Chaudhry
+RAC 2 16W F 5:00PM 5:50PM Adam Zaman Chaudhry
+PHY 242 Exploring Black Holes 3 LEC 1 16W TR 12:30PM 1:45PM Syed Moeez Hassan
+AST 342 Exploring Black Holes 3 w/ PHY 242
+PHY 304 Computational Physics 3 LEC 1 16W MW 2:00PM 3:15PM Tajdar Mufti
+PHY 505 Computational Physics 3 w/ PHY 304
+SCI 305 Computational Methods 3 w/ PHY 304
+PHY 305 Electromagnetic Fields and Waves 3 LEC 1 16W MW 9:30AM 10:45AM Bilal Khalid
+EE 330 Electromagnetic Fields and Waves 3 w/ PHY 305
+EE 502 Electrodynamics 3 w/ PHY 305
+PHY 501 Electrodynamics 3 w/ PHY 305
+PHY 307 Fundamentals of Astronomy – I 3 LEC 1 16W MW 11:30AM 12:45PM Muhammad Zeeshan
+AST 302 Fundamentals of Astronomy – I 3 w/ PHY 307
+PHY 506 Fundamentals of Astronomy – I 3 w/ PHY 307
+PHY 312 Quantum Mechanics II 3 LEC 1 16W TR 8:00AM 9:15AM TBA
+PHY 517 Quantum Mechanics 3 w/ PHY 312
+PHY 480 Seminars in Physics 1 LAB 1 16W F 10:00AM 12:50PM Syed Moeez Hassan
+PHY 712 Seminars in Physics 1 w/ PHY 480
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 19 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+PHY 5104 Quantum Machine Learning 3 LEC 1 16W TR 3:30PM 4:45PM Muhammad Faryad
+PHY 544 Topological Methods in Physics 3 LEC 1 16W MW 5:00PM 6:15PM Rizwan Khalid
+POL 100 Introduction to Political Science 4 LEC 1 16W TR 8:00AM 9:50AM Shahab Ud Din Ahmad
+LEC 2 16W MW 10:00AM 11:50AM Younis Sarwer
+LEC 3 16W TR 12:00PM 1:50PM Mariam Farooq Awan
+POL 203 Introduction to Political Theory 4 LEC 1 16W MW 4:00PM 5:50PM Adeel Hamza
+LEC 2 16W MW 12:00PM 1:50PM Adeel Hamza
+LEC 3 16W TR 4:00PM 5:50PM Adeel Hamza
+POL 212 Class Structure in Pakistan 4 LEC 1 16W TR 12:00PM 1:50PM Ateeb Ahmed
+POL 2202 Liberalism, the State and the War on
+Terror 4 LEC 1 16W TR 12:00PM 1:50PM Umair Rasheed
+POL 225 Politics of South Asia 4 LEC 1 16W MW 10:00AM 11:50AM Mariam Farooq Awan
+POL 2313 Civil Society and Social Movements 4 LEC 1 16W MW 12:00PM 1:50PM Umair Rasheed
+POL 254 Anticolonial Movement and the
+Postcolonial Politics 4 LEC 1 16W TR 10:00AM 11:50AM Mariam Farooq Awan
+POL 3012 Nations and Nationalism: From Theory
+to Practice 4 LEC 1 16W TR 10:00AM 11:50AM Asma ul-Husna Faiz
+POL 3113 Political Islam: Ideology and Politics 4 LEC 1 16W TR 4:00PM 5:50PM Taimur Rahman
+POL 3119 Political Parties 4 LEC 1 16W MW 4:00PM 5:50PM Umair Rasheed
+POL 315 The Politics of Civil War 4 LEC 1 16W MW 2:00PM 3:50PM Younis Sarwer
+POL 320 Comparative Politics 4 LEC 1 16W TR 12:00PM 1:50PM Hafiz Muhammad
+Salman Rafi
+LEC 2 16W TR 4:00PM 5:50PM Hafiz Muhammad
+Salman Rafi
+POL 328 Politics of Pakistan 4 LEC 1 16W TR 2:00PM 3:50PM Asma ul-Husna Faiz
+POL 364 Quantitative Research Method 4 LEC 1 16W TR 8:00AM 9:50AM Muhammad Hamza
+Iftikhar
+POL 365
+Gender, Nationalism, and Politics:
+Unpacking media master narratives in
+South Asia
+4 LEC 1 16W MW 10:00AM 11:50AM Maria Amir
+POL 373 State and Sovereignty 4 LEC 1 16W TR 10:00AM 11:50AM Shahab Ud Din Ahmad
+POL 388 Capitalism and Living Planet 4 LEC 1 16W TR 2:00PM 3:50PM Ateeb Ahmed
+ENV 353 Capitalism and Living Planet 4 w/ POL 388
+POL 4112 Political Leadership 4 LEC 1 16W MW 2:00PM 3:50PM Mohammad Waseem
+POL 468 The Middle East in Global Politics 4 LEC 1 16W TR 2:30PM 4:20PM Muhammad Hamza
+Iftikhar
+PSY 100 Introduction to Psychology and Human
+Behavior 4 LEC 1 16W MW 8:00AM 9:50AM Arman Ashraf
+LEC 2 16W TR 10:00AM 11:50AM Yasser Hashmi
+LEC 3 16W MW 10:00AM 11:50AM Natasha Sohail Barlas
+PSY 220 Psychopathology 4 LEC 1 16W TR 11:00AM 12:50PM Muhammad Azam
+Khalid
+PSY 232 Theories of Personality 4 LEC 1 16W TR 2:00PM 3:50PM Imran Rashid
+PSY 300 Social Psychology 4 LEC 1 16W MW 11:30AM 1:20PM Imran Rashid
+PSY 309 Human Memory 4 LEC 1 16W TR 2:00PM 3:50PM Yasser Hashmi
+PSY 315 Memoirs of Madness 4 LEC 1 16W TR 2:00PM 3:50PM Humair Yusuf
+PSY 316 Mind Matters: The Psychology of
+Intelligence and AI 4 LEC 1 16W TR 10:00AM 11:50AM Natasha Sohail Barlas
+Suleman Shahid
+CS 326 Mind Matters: The Psychology of
+Intelligence and AI 4 w/ PSY 316
+PSY 325 Positive Psychology and The Pursuit of
+Happiness 4 LEC 1 16W TR 8:00AM 9:50AM Arman Ashraf
+PSY 332 Agency and Culture 4 LEC 1 16W TR 12:00PM 1:50PM Ahmed Asad
+ANTH 364 Agency and Culture 4 w/ PSY 332
+REL 218 Work as Sacred: Career, Passion, and
+the Good Life 4 LEC 1 16W MW 1:00PM 2:50PM Mian Muhammad
+Nauman Faizi
+REL 332 What is "Islamic" history? 4 LEC 1 16W TR 8:00AM 9:50AM Irfan Moeen Khan
+HIST 3305 What is "Islamic" history? 4 w/ REL 332
+SCI 203 Air Pollution 3 LEC 1 16W TR 3:30PM 4:45PM Shahana Khurshid
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 20 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+ENV 237 Air Pollution 3 w/ SCI 203
+SCI 205 Modeling the Environment 3 LEC 1 16W TR 10:30AM 11:45AM Talha Manzoor
+ENV 244 Modeling the Environment 3 w/ SCI 205
+SCI 210 Energy and Information 3 LEC 1 16W MW 3:30PM 4:45PM Walther Schwarzacher
+Aeysha Khalique
+SCP 501 Research Methods in the Social
+Sciences 3 SEM 1 16W T 10:00AM 12:50PM Dominic William Esler
+Muhammad Hamza
+Iftikhar
+Younis Sarwer
+SCP 513 Society, Politics, and Education 3 SEM 1 16W W 11:00AM 1:50PM Tania Saeed
+SCP 542 Nature and Society 3 SEM 1 16W M 10:00AM 12:50PM Ali Nobil Ahmad
+Waqar Zaidi
+SCRM 6201 Logistics Management 3 LEC 1 MS2 FSU 8:30AM 10:30AM Sheikh Attique Ur
+Rehman
+Tabjeel Ashraf
+SCRM 6202 Supply Management 3 LEC 1 MS2 FSU 2:00PM 4:00PM Muhammad Shakeel
+Sadiq Jajja
+Raja Usman Khalid
+SCRM 6301 Retailing Strategy and Operations 3 LEC 1 MS2 FSU 4:30PM 6:30PM Mahira Ilyas
+SOC 100 Introduction to Sociology 4 LEC 1 16W TR 2:00PM 3:50PM Amen Jaffer
+LEC 2 16W MW 2:00PM 3:50PM Umair Javed
+SOC 244 Language, Culture, and Society 4 LEC 1 16W TR 10:00AM 11:50AM Aftab Nasir
+SOC 271 Deviance and Social Control 4 LEC 1 16W TR 4:30PM 6:20PM Amen Jaffer
+SOC 283 Urban Infrastructure and Services 4 LEC 1 16W MW 3:00PM 4:50PM Fizzah Sajjad
+ENV 245 Urban Infrastructure and Services 4 w/ SOC 283
+SOC 320 Quantitative Research Methods 4 LEC 1 16W TR 2:00PM 3:50PM Maryam Ibrahim
+SOC 334 The Informal Economy 4 LEC 1 16W MW 10:00AM 11:50AM Umair Javed
+SOC 346 The Politics of Resources 4 LEC 1 16W MW 4:00PM 5:50PM Ali Nobil Ahmad
+ENV 336 The Politics of Resources 4 w/ SOC 346
+POL 378 The Politics of Resources 4 w/ SOC 346
+SOC 383 Racism, Migration and Displacement 4 LEC 1 16W TR 12:00PM 1:50PM Ali Nobil Ahmad
+SOC 384 Urban Transformations in the Global
+South 4 LEC 1 16W MW 12:00PM 1:50PM Fizzah Sajjad
+ENV 344 Urban Transformations in the Global
+South 4 w/ SOC 384
+SOC 385 Introduction to Mobilities Studies 4 LEC 1 16W MW 4:30PM 6:20PM Maryam Altaf
+ENV 343 Introduction to Mobilities Studies 4 w/ SOC 385
+SOC 483 Gender and the City in the Global
+South 4 LEC 1 16W MW 9:00AM 10:50AM Maryam Altaf
+ENV 452 Gender and the City in the Global
+South 4 w/ SOC 483
+GSS 422 Gender and the City in the Global
+South 4 w/ SOC 483
+SS 100 Writing and Communication 4 LEC 1 16W MW 12:00PM 1:50PM Syeda Habibah Hussain
+Rizvi
+LEC 2 16W TR 12:00PM 1:50PM Mahrukh Baig
+LEC 3 16W TR 10:30AM 12:20PM Syeda Habibah Hussain
+Rizvi
+LEC 4 16W TR 10:00AM 11:50AM Hajra Ikram Butt
+LEC 5 16W MW 2:00PM 3:50PM Afsheen Salahuddin
+LEC 6 16W TR 9:00AM 10:50AM Younis Bin Azeem
+LEC 7 16W TR 4:00PM 5:50PM Aamna Khalid
+LEC 8 16W TR 10:00AM 11:50AM Syed Javed Nazir
+LEC 9 16W MW 11:00AM 12:50PM Huda Imtiaz
+LEC 10 16W TR 12:00PM 1:50PM Sana Mohsin
+LEC 11 16W MW 2:00PM 3:50PM Farhana Shahzad
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 21 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 12 16W MW 9:30AM 11:20AM Zoya Mirza
+LEC 13 16W MW 2:00PM 3:50PM Anam Hassan
+LEC 14 16W TR 1:00PM 2:50PM Huda Imtiaz
+LEC 15 16W TR 2:00PM 3:50PM Zainab Sattar
+LEC 16 16W TR 2:00PM 3:50PM Mahrukh Baig
+LEC 17 16W TR 8:00AM 9:50AM Sheikh Taha Munir
+LEC 18 16W MW 12:00PM 1:50PM Sana Mohsin
+LEC 19 16W MW 8:00AM 9:50AM Sheikh Taha Munir
+LEC 20 16W MW 9:00AM 10:50AM Uzma Safdar
+LEC 21 16W TR 4:30PM 6:20PM Furrha Ahsan
+LEC 22 16W TR 2:00PM 3:50PM Farhana Shahzad
+LEC 23 16W TR 4:00PM 5:50PM Aqib Ali
+LEC 24 16W TR 11:00AM 12:50PM Younis Bin Azeem
+LEC 25 16W MW 11:00AM 12:50PM Younis Bin Azeem
+LEC 26 16W MW 2:00PM 3:50PM Maria Amir
+SS 101 Islamic Studies 2 LEC 1 16W T 1:00PM 2:50PM Baqar Hassan Syed
+LEC 2 16W F 4:00PM 5:50PM Aurangzeb Haneef
+LEC 3 16W F 10:00AM 11:50AM Irfan Moeen Khan
+LEC 4 16W F 8:00AM 9:50AM Aurangzeb Haneef
+LEC 5 16W M 8:00AM 9:50AM Asif Iftikhar
+LEC 6 16W F 2:00PM 3:50PM Essam Fahim
+SS 102 Pakistan Studies: Culture and Heritage 2 LEC 1 16W M 8:00AM 9:50AM Hafsa Omar Khawaja
+LEC 2 16W F 4:00PM 5:50PM Faaria Khan
+LEC 3 16W F 2:00PM 3:50PM Manahil Raza
+LEC 4 16W T 10:00AM 11:50AM Faaria Khan
+LEC 5 16W F 8:00AM 9:50AM Manahil Raza
+LEC 6 16W R 8:00AM 9:50AM Faaria Khan
+LEC 7 16W R 10:00AM 11:50AM Manahil Raza
+LEC 8 16W F 11:00AM 12:50PM Faaria Khan
+LEC 9 16W T 8:00AM 9:50AM Manahil Raza
+SS 104 Understanding the Quran 1 LAB 1 16W F 8:00AM 10:50AM Asif Iftikhar
+SS 1312 Fundamentals of Raag and Taal [Vocal
+and Flute] 4 LEC 1 16W MW 2:00PM 3:50PM Muhammad Hanif
+LEC 2 16W MW 4:00PM 5:50PM Muhammad Hanif
+SS 187 Applied Statistics for Humanities 4 LEC 1 16W TR 1:30PM 3:20PM Muhammad Salaar Arif
+Khan
+SS 189 Data Literacy 4 LEC 1 16W M 4:00PM 5:50PM Muhammad Saad Imtiaz
+16W F 4:00PM 5:50PM Zainab Sattar
+Aneeqa Mazhar Wattoo
+Farhana Shahzad
+SS 233 Media Writing 4 LEC 1 16W MW 2:00PM 3:50PM Syed Javed Nazir
+SS 3302 Professional Communication Skills 4 LEC 1 16W MW 2:00PM 3:50PM Aamna Khalid
+SSE 101 SSE Tutorials 0.5 LEC 1 16W F 10:00AM 12:50PM TBA
+LEC 2 16W F 10:00AM 12:50PM TBA
+LEC 3 16W F 10:00AM 12:50PM TBA
+LEC 4 16W F 10:00AM 12:50PM TBA
+LEC 5 16W F 10:00AM 12:50PM TBA
+LEC 6 16W F 10:00AM 12:50PM TBA
+LEC 7 16W F 10:00AM 12:50PM TBA
+LEC 8 16W F 10:00AM 12:50PM TBA
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 22 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+LEC 9 16W F 10:00AM 12:50PM TBA
+LEC 10 16W F 10:00AM 12:50PM TBA
+LEC 11 16W F 10:00AM 12:50PM TBA
+LEC 12 16W F 10:00AM 12:50PM TBA
+LEC 13 16W F 10:00AM 12:50PM TBA
+LEC 14 16W F 10:00AM 12:50PM TBA
+LEC 15 16W F 10:00AM 12:50PM TBA
+LEC 16 16W F 10:00AM 12:50PM TBA
+LEC 17 16W F 10:00AM 12:50PM TBA
+LEC 18 16W F 10:00AM 12:50PM TBA
+LEC 19 16W F 10:00AM 12:50PM TBA
+LEC 20 16W F 10:00AM 12:50PM TBA
+LEC 21 16W F 10:00AM 12:50PM TBA
+LEC 22 16W F 10:00AM 12:50PM TBA
+LEC 23 16W F 10:00AM 12:50PM TBA
+LEC 24 16W F 10:00AM 12:50PM TBA
+LEC 25 16W F 10:00AM 12:50PM TBA
+LEC 26 16W F 10:00AM 12:50PM TBA
+LEC 27 16W F 10:00AM 12:50PM TBA
+LEC 28 16W F 10:00AM 12:50PM TBA
+LEC 29 16W F 10:00AM 12:50PM TBA
+LEC 30 16W F 10:00AM 12:50PM TBA
+LEC 31 16W F 10:00AM 12:50PM TBA
+LEC 32 16W F 10:00AM 12:50PM TBA
+LEC 33 16W F 10:00AM 12:50PM TBA
+LEC 34 16W F 10:00AM 12:50PM TBA
+LEC 35 16W F 10:00AM 12:50PM TBA
+LEC 36 16W F 10:00AM 12:50PM TBA
+LEC 37 16W F 10:00AM 12:50PM TBA
+SSE 512 Technology Entrepreneurship – From
+Lab to Market 3 LEC 1 16W TR 11:00AM 12:15PM Walther Schwarzacher
+Jazib Zahir
+SWR 102 Swimming for Beginners 1 PRT 1 16W TR 10:00AM 11:15AM Chaudhary Abdul Aziz
+Muhammad Haider
+Awan
+PRT 2 16W MW 10:00AM 11:15AM Khalida Bashir
+Rabia Yasin
+PRT 3 16W TR 2:00PM 3:15PM Rashid Ahmad
+Azmat Ullah
+PRT 4 16W TR 4:00PM 5:15PM Shahmira Ashfaq
+Kausar Farooq
+PRT 5 16W TR 12:00PM 1:15PM Rabia Yasin
+Khalida Bashir
+PRT 6 16W MW 12:00PM 1:15PM Muhammad Haider
+Awan
+Chaudhary Abdul Aziz
+PRT 7 16W MW 2:00PM 3:15PM Kausar Farooq
+Shahmira Ashfaq
+PRT 8 16W MW 4:00PM 5:15PM Azmat Ullah
+Rashid Ahmad
+SWR 103 Strength Training and Conditioning for
+Beginners 1 PRT 1 16W MW 10:00AM 11:15AM Muhammad Bilal Iqbal
+Khan
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 23 of
+26
+Course Code Course Title Credit
+Hrs. Section Session Days Start Time End Time Instructor
+PRT 2 16W TR 4:00PM 5:15PM Haider Ali
+PRT 3 16W MW 4:00PM 5:15PM Muhammad Shakeel
+PRT 4 16W MW 10:00AM 11:15AM Kanwal Yousaf
+PRT 5 16W TR 11:30AM 12:45PM Aruba Naz
+PRT 6 16W MW 4:00PM 5:15PM Shabana Kausar
+SWR 104 Basketball for Beginners 1 PRT 1 16W MW 5:00PM 6:15PM Mohsin Riaz
+SWR 105 Walk, Jog and Stretch for Fitness 1 PRT 1 16W MW 3:30PM 4:45PM Babar Asad Khan
+SWR 106 Squash for Beginners Course 1 PRT 1 16W MW 4:00PM 5:15PM Qaisar Sarwar
+SWR 107 Badminton for Beginner Single and
+Doubles 1 PRT 1 16W TR 4:00PM 5:15PM Muhammad Adnan
+SWR 108 Volleyball for Beginners Course 1 PRT 1 16W MW 5:00PM 6:15PM Muhammad Imran
+TME 6101 Tech-Entrepreneurship 3 LEC 1 MS2 FSU 4:15PM 6:15PM Muhammad Shehryar
+Shahid
+TME 6102 Business Venture Planning 3 LEC 1 MS2 FSU 2:00PM 4:00PM Shezeen Salim Hemani
+Bushra Naqvi
+TME 6201 Technology, Design and Innovation
+Management 3 LEC 1 MS2 FSU 8:30AM 10:30AM Salma Zaman
+Sheikh Badar
+Khushnood
+TME 6202 Technology and Operations
+Management 3 LEC 1 MS2 FSU 10:45AM 12:45PM Raja Usman Khalid
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 24 of
+26
+Session Dates
+16W 1/11-2/4, 2/6-3/8, 3/15-4/30
+12W - FBR 1/11-2/4, 2/6-3/7, 3/15-4/16
+8W2-PhD 3/15-5/14
+8Wk1 1/11-2/4, 2/6-3/7
+16W (eWks) 1/18-1/24, 2/1-2/7, 2/15-2/21, 3/1-3/7, 3/15-3/21, 3/29-4/4, 4/12-4/18, 4/26-4/30
+8W1-PhD 1/11-2/4, 2/6-3/5
+8Wk2 3/15-4/30
+6W1 - FBR 1/11-2/4, 2/6-2/19
+6W2 - FBR 3/1-3/7, 3/15-4/16
+M02 11/28-11/29, 12/12-12/13, 12/26-12/27, 1/9-1/10, 1/23-1/24, 2/6-2/7, 2/20-2/21, 3/6-3/7, 3/20-3/21
+M05 12/26-12/27, 1/9-1/10, 1/23-1/24, 2/6-2/7, 2/20-2/21, 3/6-3/7, 3/20-3/21, 4/3-4/4, 4/17-4/18
+MS2-HMI-First Half 1/16-1/17, 1/29-1/31, 2/13-2/14, 2/26-2/28
+MS2-HMI-Second Half 3/26-3/28, 4/10-4/11, 4/23-4/25, 5/8-5/9
+M03 4/3-4/4, 4/17-4/18, 4/30-5/2, 5/8-5/9, 5/22-5/23, 6/5-6/6
+EDUX(Alternate Sat-Sun) 1/9-1/10, 1/23-1/24, 2/6-2/7, 2/20-2/21, 3/6-3/7, 3/20-3/21, 4/3-4/4
+8W1 (oWks) 1/11-1/17, 1/25-1/31, 2/8-2/14, 2/22-2/28
+16W (oWks) 1/11-1/17, 1/25-1/31, 2/8-2/14, 2/22-2/28, 3/8-3/14, 3/22-3/28, 4/5-4/11, 4/19-4/25
+MS2 1/16-1/17, 1/29-1/31, 2/13-2/14, 2/26-2/28, 3/26-3/28, 4/10-4/11, 4/23-4/25, 5/8-5/9
+8W1 (eWks) 1/18-1/24, 2/1-2/7, 2/15-2/21, 3/1-3/5
+8W2 (oWks) 3/15-3/21, 3/29-4/4, 4/12-4/18, 4/26-5/2, 5/10-5/14
+8W2 3/15-5/14
+8W2 (eWks) 3/22-3/28, 4/5-4/11, 4/19-4/25, 5/3-5/9
+Days M = Monday, T = Tuesday, W = Wednesday, R = Thursday, F = Friday, S = Saturday, Su = Sunday
+Class LEC = Lecture, LAB = Laboratory, REC/RAC = Recitation
+Instructor "TBA" means To be announced
+Office of the Registrar [portal.lums.edu.pk/registraroffice] Page 25 of
+26
