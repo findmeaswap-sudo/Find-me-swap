@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Course Swap</title>
+<style>
+:root{--bg:#f4f8f5;--card:#fff;--ink:#10291f;--line:#cfe0d6;--go:#0b5d3b;--hit:#e2f1e8;--gold:#b8963e}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+header{background:var(--go);color:#fff;text-align:center;padding:1.8rem 1rem;border-bottom:4px solid var(--gold)}
+h1{font:600 2.2rem Georgia,serif;margin:0}h2{font:600 1.25rem Georgia,serif;color:var(--go)}
+main{max-width:40rem;margin:auto;padding:1rem}
+section,li{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1rem;margin:0 0 .7rem}
+ul{list-style:none;padding:0}
+input,select,button{font:inherit;width:100%;padding:.7rem;border-radius:10px;border:1px solid var(--line);background:#fff;color:var(--ink);margin:.25rem 0}
+button{background:var(--go);color:#fff;border:0;font-weight:600;cursor:pointer}
+input[type=checkbox]{width:auto;margin-right:.4rem}
+.sug{max-height:14rem;overflow:auto;border:1px solid var(--go);border-radius:10px}
+.sug button{background:#fff;color:var(--ink);text-align:left;font-weight:400;margin:0;border-radius:0}
+#msg{position:sticky;top:0;background:var(--hit);text-align:center;padding:.5rem;font-weight:600}#msg:empty{display:none}
+</style></head><body>
+<header><h1>Course Swap</h1><p>Student-run. Not an official LUMS service.</p></header>
+<main><p id="msg" role="status"></p>
+
+<section id="login">
+<h2>Sign in</h2>
+<input id="email" type="email" placeholder="you@lums.edu.pk">
+<button id="send">Email me a code</button>
+<input id="code" inputmode="numeric" placeholder="Code from the email">
+<button id="verify">Sign in</button>
+</section>
+
+<section id="profile" hidden>
+<h2>Your details</h2>
+<input id="name" placeholder="Name">
+<input id="phone" inputmode="numeric" placeholder="WhatsApp: 03XXXXXXXXX">
+<select id="school"><option>SDSB</option><option>SBASSE</option><option>MGSHSS</option><option>SAHSOL</option><option>SOE</option></select>
+<label><input id="ok" type="checkbox">My name and number may be shown to students in my swap, only after all of us confirm.</label>
+<button id="save">Save</button>
+</section>
+
+<div id="app" hidden>
+<section>
+<h2>I have</h2>
+<input id="hc" placeholder="Search course code or name" autocomplete="off"><div class="sug" id="hcl" hidden></div><select id="hs"></select>
+<h2>I want</h2>
+<input id="wc" placeholder="Search course code or name" autocomplete="off"><div class="sug" id="wcl" hidden></div><select id="ws"></select>
+<button id="add">Add this option</button>
+<p id="wl"></p>
+<button id="post">Post my request</button>
+</section>
+<h2>Possible swaps</h2><ul id="m"></ul>
+<h2>My requests</h2><ul id="r"></ul>
+<button id="out">Sign out</button>
+</div>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script>
+const db=supabase.createClient("https://enicomipjsjcbrptlnec.supabase.co","sb_publishable_I52WKPdfz52vwK7Wxr3YKQ_hTkAcQCX");
+const $=id=>document.getElementById(id), say=t=>$("msg").textContent=t;
+const C={}, label={}, picked={}; let wants=[];
+
+function parse(text){
+  text=text.split(/\n\s*Session Dates\s*\n/)[0]
+    .replace(/^(Office of the Registrar.*|\d+\s*$|Course Code Course Title.*|Hrs\. Section.*)$/gm,"");
+  const alias=[];
+  for(const chunk of text.split(/\n(?=[A-Z]{2,5} [A-Z]?\d{2,4}[A-Z]? )/)){
+    const s=chunk.replace(/\s+/g," ").trim();
+    const code=(s.match(/^[A-Z]{2,5} [A-Z]?\d{2,4}[A-Z]?/)||[])[0];
+    if(!code)continue;
+    const w=s.match(/ w\/ ([A-Z]{2,5} [A-Z]?\d{2,4}[A-Z]?)/);
+    if(w){alias.push([code,w[1]]);continue}
+    const at=s.search(/ (LEC|LAB|SEM|PRT|RAC) \d+ /);
+    if(at<0)continue;
+    const title=s.slice(code.length,at).replace(/ [\d.]+$/,"").trim();
+    const re=/(LEC|LAB|SEM|PRT|RAC) (\d+) (.*?)\b([MTWRFSU]{1,4}) (\d+:\d\d[AP]M) (\d+:\d\d[AP]M) ?(.*?)(?= (?:LEC|LAB|SEM|PRT|RAC) \d+ |$)/g;
+    const all=[...s.slice(at).matchAll(re)].map(m=>({t:m[1],n:+m[2],id:m[1]+" "+m[2],
+      info:`${/^8W/.test(m[3])?m[3].trim()+" ":""}${m[4]} ${m[5]}-${m[6]} ${m[7].slice(0,30)}`}));
+    const main=all.filter(x=>!/LAB|RAC/.test(x.t)), subs=all.filter(x=>/LAB|RAC/.test(x.t));
+    for(const x of subs){
+      const before=all.slice(0,all.indexOf(x)).reverse().find(y=>main.includes(y));
+      const p=(x.t==="LAB"&&main.find(y=>y.n===x.n))||before||main[0];
+      if(p)(p.subs=p.subs||[]).push(x);
+    }
+    const list=main.length?main.flatMap(p=>p.subs?p.subs.map(x=>[p.id+"+"+x.id,p.info+" | "+x.id+" "+x.info,p.n]):[[p.id,p.info,p.n]])
+      :subs.map(x=>[x.id,x.info,x.n]);
+    list.sort((a,b)=>a[2]-b[2]);
+    C[code]={title,list};
+    for(const[id,info]of list)label[code+"|"+id]=`${code} ${id} (${info})`;
+  }
+  for(const[a,b]of alias)if(C[b])C[b].title+=" / "+a;
+}
+
+function fill(sel,code){
+  $(sel).replaceChildren(...(C[code]?C[code].list.map(([id,info])=>new Option(id+" · "+info,id)):[new Option("Choose a course first","")]));
+}
+function combo(id,sel){
+  const box=$(id), l=$(id+"l");
+  const show=()=>{
+    const q=box.value.toLowerCase().replace(/\s/g,"");
+    l.replaceChildren(...Object.keys(C).filter(c=>(c+C[c].title).toLowerCase().replace(/\s/g,"").includes(q)).slice(0,40).map(c=>{
+      const b=document.createElement("button");b.textContent=c+" · "+C[c].title;
+      b.onclick=()=>{picked[id]=c;box.value=b.textContent;fill(sel,c);l.hidden=true};return b}));
+    l.hidden=false;
+  };
+  box.onfocus=()=>{box.select();picked[id]||show()};
+  box.oninput=()=>{picked[id]="";fill(sel,"");show()};
+  fill(sel,"");
+}
+
+function loop(start,pool){
+  const gets=(a,b)=>!(a.mine&&b.mine)&&a.wants.includes(b.have);
+  for(let len=2;len<=4;len++){
+    const walk=path=>{
+      const last=path[path.length-1];
+      if(path.length===len)return gets(last,start)?path:null;
+      for(const p of pool)if(!p.mine&&!path.includes(p)&&gets(last,p)){const f=walk([...path,p]);if(f)return f}
+    };
+    const found=walk([start]);if(found)return found;
+  }
+}
+function list(id,nodes,empty){
+  $(id).replaceChildren(...(nodes.length?nodes:[empty]).map(n=>{const li=document.createElement("li");li.append(n);return li}));
+}
+const name=k=>label[k]||k.replace("|"," ");
+async function refresh(){
+  const{data,error}=await db.rpc("pool");
+  if(error)return say(error.message);
+  const mine=data.filter(x=>x.mine);
+  list("m",mine.map(x=>[x,loop(x,data)]).filter(x=>x[1]).map(([x,c])=>`A ${c.length}-way swap is possible: you give ${name(x.have)} and get ${name(c[1].have)}.`),"None yet. We check every time you open this page.");
+  list("r",mine.map(x=>{const d=document.createElement("div");d.textContent=`Have ${name(x.have)}. Want ${x.wants.map(name).join(" or ")}.`;
+    const b=document.createElement("button");b.textContent="Delete";
+    b.onclick=async()=>{await db.from("requests").delete().eq("id",x.id);refresh()};d.append(b);return d}),"Nothing posted yet.");
+}
+async function route(){
+  const{data:{session}}=await db.auth.getSession();
+  let has=false;
+  if(session){const{data}=await db.from("profiles").select("id").maybeSingle();has=!!data}
+  $("login").hidden=!!session;$("profile").hidden=!session||has;$("app").hidden=!has;
+  if(has)refresh();
+}
+
+$("send").onclick=async()=>{
+  const email=$("email").value.trim().toLowerCase();
+  if(!email.endsWith("@lums.edu.pk"))return say("Use your LUMS email.");
+  say("Sending…");
+  const{error}=await db.auth.signInWithOtp({email});
+  say(error?error.message:"Check Outlook, including junk.");
+};
+$("verify").onclick=async()=>{
+  const{error}=await db.auth.verifyOtp({email:$("email").value.trim().toLowerCase(),token:$("code").value.trim(),type:"email"});
+  say(error?error.message:"");if(!error)route();
+};
+$("save").onclick=async()=>{
+  const{data:{user}}=await db.auth.getUser();
+  const{error}=await db.from("profiles").insert({id:user.id,name:$("name").value.trim(),whatsapp:$("phone").value.trim(),school:$("school").value,consent:$("ok").checked});
+  say(error?"Enter your name, an 11-digit number starting 03, and tick the box.":"");if(!error)route();
+};
+$("add").onclick=()=>{
+  if(!picked.wc)return say("Choose the course you want.");
+  const k=picked.wc+"|"+$("ws").value;
+  if(!wants.includes(k))wants.push(k);
+  $("wl").textContent="You would accept: "+wants.map(name).join(" or ");say("");
+};
+$("post").onclick=async()=>{
+  const have=picked.hc&&picked.hc+"|"+$("hs").value, w=wants.filter(x=>x!==have);
+  if(!have||!w.length)return say("Choose what you have and add at least one option.");
+  const{error}=await db.from("requests").insert({have,wants:w});
+  say(error?error.message:"Posted.");
+  if(!error){wants=[];$("wl").textContent="";refresh()}
+};
+$("out").onclick=async()=>{await db.auth.signOut();location.reload()};
+
+fetch("schedule.txt").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{parse(t);combo("hc","hs");combo("wc","ws");route()})
+  .catch(()=>say("Could not load schedule.txt"));
+</script></body></html>
