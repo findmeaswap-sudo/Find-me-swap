@@ -17,6 +17,13 @@ input[type=checkbox]{width:auto;margin-right:.4rem}
 .sug{max-height:14rem;overflow:auto;border:1px solid var(--go);border-radius:10px}
 .sug button{background:#fff;color:var(--ink);text-align:left;font-weight:400;margin:0;border-radius:0}
 #msg{position:sticky;top:0;background:var(--hit);text-align:center;padding:.5rem;font-weight:600}#msg:empty{display:none}
+.row{display:flex;gap:.7rem;align-items:flex-start;margin:.5rem 0}
+.tag{flex:0 0 4.2rem;font-weight:700;font-size:.85rem;border-radius:8px;padding:.25rem;text-align:center;background:var(--hit);color:var(--go)}
+.row small{display:block;color:#526468}
+.status{font-weight:600;margin:.7rem 0 .3rem}
+button.alt{background:#fff;color:var(--go);border:1px solid var(--go)}
+a.wa{display:block;text-align:center;padding:.7rem;border:1px solid var(--go);border-radius:10px;color:var(--go);font-weight:600;margin:.3rem 0}
+.chip{width:auto;margin:.2rem;background:var(--hit);color:var(--ink);font-weight:500;text-align:left}
 </style></head><body>
 <header><h1>Course Swap</h1><p>Student-run. Not an official LUMS service.</p></header>
 <main><p id="msg" role="status"></p>
@@ -40,15 +47,15 @@ input[type=checkbox]{width:auto;margin-right:.4rem}
 
 <div id="app" hidden>
 <section>
-<h2>I have</h2>
+<h2>1. The section you have</h2>
 <input id="hc" placeholder="Search course code or name" autocomplete="off"><div class="sug" id="hcl" hidden></div><select id="hs"></select>
-<h2>I want</h2>
+</section><section><h2>2. What you would accept</h2><p>Add as many options as you like. More options means more matches.</p>
 <input id="wc" placeholder="Search course code or name" autocomplete="off"><div class="sug" id="wcl" hidden></div><select id="ws"></select>
 <button id="add">Add this option</button>
-<p id="wl"></p>
+<div id="wl"></div>
 <button id="post">Post my request</button>
 </section>
-<h2>Possible swaps</h2><ul id="m"></ul>
+<h2>Your swaps</h2><button class="alt" id="again">Check again</button><ul id="m"></ul>
 <h2>My requests</h2><ul id="r"></ul>
 <button id="out">Sign out</button>
 </div>
@@ -97,7 +104,7 @@ function combo(id,sel){
   const box=$(id), l=$(id+"l");
   const show=()=>{
     const q=box.value.toLowerCase().replace(/\s/g,"");
-    l.replaceChildren(...Object.keys(C).filter(c=>(c+C[c].title).toLowerCase().replace(/\s/g,"").includes(q)).slice(0,40).map(c=>{
+    l.replaceChildren(...Object.keys(C).filter(c=>(c+C[c].title).toLowerCase().replace(/\s/g,"").includes(q)).map(c=>{
       const b=document.createElement("button");b.textContent=c+" · "+C[c].title;
       b.onclick=()=>{picked[id]=c;box.value=b.textContent;fill(sel,c);l.hidden=true};return b}));
     l.hidden=false;
@@ -122,14 +129,71 @@ function list(id,nodes,empty){
   $(id).replaceChildren(...(nodes.length?nodes:[empty]).map(n=>{const li=document.createElement("li");li.append(n);return li}));
 }
 const name=k=>label[k]||k.replace("|"," ");
+const DAYS={MWF:"Mon, Wed, Fri",MW:"Mon & Wed",TR:"Tue & Thu",WF:"Wed & Fri",MF:"Mon & Fri",RF:"Thu & Fri",M:"Monday",T:"Tuesday",W:"Wednesday",R:"Thursday",F:"Friday",S:"Saturday",U:"Sunday",SU:"Sat & Sun",FSU:"Fri to Sun"};
+function el(tag,text,cls){const e=document.createElement(tag);if(text)e.textContent=text;if(cls)e.className=cls;return e}
+function row(tag,key){
+  const[code,id]=key.split("|"), found=C[code]&&C[code].list.find(x=>x[0]===id);
+  const r=el("div","","row"), t=el("div");
+  t.append(el("strong",`${code} · ${id}`));
+  if(found)for(const part of found[1].split(" | "))t.append(el("small",part.replace(/\b(MWF|FSU|MW|TR|WF|MF|RF|SU|[MTWRFSU])(?= \d)/g,d=>DAYS[d])));
+  r.append(el("span",tag,"tag"),t);return r;
+}
+function button(text,cls,fn){const b=el("button",text,cls);b.onclick=fn;return b}
+function loops(start,pool){
+  const out=[], gets=(a,b)=>a.wants.includes(b.have);
+  for(let len=2;len<=4;len++){
+    const walk=path=>{
+      if(out.length>=30)return;
+      const last=path[path.length-1];
+      if(path.length===len){if(gets(last,start))out.push(path);return}
+      for(const p of pool)if(!p.mine&&!path.includes(p)&&gets(last,p))walk([...path,p]);
+    };
+    walk([start]);
+  }
+  return out;
+}
+const canon=ids=>{const i=ids.indexOf(Math.min(...ids));return[...ids.slice(i),...ids.slice(0,i)]};
+async function answer(ids,yes){
+  const{error}=await db.rpc("respond",{p:ids,yes});
+  say(error?error.message:yes?"Confirmed.":"Declined.");refresh();
+}
+async function card(c,ids,v){
+  const d=el("div");
+  d.append(el("strong",c.length===2?"Direct swap with 1 student":`Swap loop of ${c.length} students`),row("You give",c[0].have),row("You get",c[1].have));
+  const yes=v?Number(v.yes):0;
+  if(v&&Number(v.no)){d.append(el("p","Someone declined this swap.","status"));return d}
+  if(yes===c.length){
+    const{data}=await db.rpc("contacts",{p:ids});
+    if(data&&data.length){
+      d.append(el("p","Everyone confirmed. Message them before anyone drops a course.","status"));
+      for(const x of data){const a=el("a",`WhatsApp ${x.name} (${x.whatsapp}), has ${x.have.replace("|"," ")}`,"wa");
+        a.href="https://wa.me/92"+x.whatsapp.slice(1);a.target="_blank";a.rel="noopener";d.append(a)}
+      return d;
+    }
+  }
+  if(v&&v.mine)d.append(el("p",`You confirmed. ${yes} of ${c.length} so far. Numbers appear when everyone has.`,"status"));
+  else d.append(el("p",`${yes} of ${c.length} confirmed.`,"status"),
+    button("Confirm and share my number","",()=>answer(ids,true)),button("Decline","alt",()=>answer(ids,false)));
+  return d;
+}
 async function refresh(){
   const{data,error}=await db.rpc("pool");
   if(error)return say(error.message);
-  const mine=data.filter(x=>x.mine);
-  list("m",mine.map(x=>[x,loop(x,data)]).filter(x=>x[1]).map(([x,c])=>`A ${c.length}-way swap is possible: you give ${name(x.have)} and get ${name(c[1].have)}.`),"None yet. We check every time you open this page.");
-  list("r",mine.map(x=>{const d=document.createElement("div");d.textContent=`Have ${name(x.have)}. Want ${x.wants.map(name).join(" or ")}.`;
-    const b=document.createElement("button");b.textContent="Delete";
-    b.onclick=async()=>{await db.from("requests").delete().eq("id",x.id);refresh()};d.append(b);return d}),"Nothing posted yet.");
+  const{data:votes,error:e2}=await db.rpc("my_votes");
+  if(e2)return say(e2.message);
+  const V={};for(const v of votes)V[v.ids.map(Number).join()]=v;
+  const mine=data.filter(x=>x.mine), found=[];
+  for(const x of mine){
+    const all=loops(x,data).map(c=>{const ids=canon(c.map(r=>Number(r.id)));return{c,ids,v:V[ids.join()]}});
+    const score=a=>a.v?(Number(a.v.no)?-1:Number(a.v.yes)+1):0;
+    found.push(...all.sort((a,b)=>score(b)-score(a)).slice(0,5));
+  }
+  list("m",await Promise.all(found.map(a=>card(a.c,a.ids,a.v))),"No swaps yet. Check back after more students post.");
+  list("r",mine.map(x=>{const d=el("div");d.append(row("Have",x.have),...x.wants.map(w=>row("Want",w)),
+    button("Delete (do this once you have swapped)","alt",async()=>{await db.from("requests").delete().eq("id",x.id);refresh()}));return d}),"Nothing posted yet.");
+}
+function showWants(){
+  $("wl").replaceChildren(...wants.map(w=>button(name(w)+"  ✕","chip",()=>{wants=wants.filter(x=>x!==w);showWants()})));
 }
 async function route(){
   const{data:{session}}=await db.auth.getSession();
@@ -159,15 +223,16 @@ $("add").onclick=()=>{
   if(!picked.wc)return say("Choose the course you want.");
   const k=picked.wc+"|"+$("ws").value;
   if(!wants.includes(k))wants.push(k);
-  $("wl").textContent="You would accept: "+wants.map(name).join(" or ");say("");
+  showWants();say("");
 };
 $("post").onclick=async()=>{
   const have=picked.hc&&picked.hc+"|"+$("hs").value, w=wants.filter(x=>x!==have);
   if(!have||!w.length)return say("Choose what you have and add at least one option.");
   const{error}=await db.from("requests").insert({have,wants:w});
   say(error?error.message:"Posted.");
-  if(!error){wants=[];$("wl").textContent="";refresh()}
+  if(!error){wants=[];showWants();refresh()}
 };
+$("again").onclick=()=>refresh();
 $("out").onclick=async()=>{await db.auth.signOut();location.reload()};
 
 fetch("schedule.txt").then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{parse(t);combo("hc","hs");combo("wc","ws");route()})
